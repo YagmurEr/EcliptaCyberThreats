@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-28T17:29:44+00:00",
+ "guncelleme": "2026-11-29T02:01:29+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -115,6 +115,15 @@
    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
    "ozet": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
    "grup": "Microsoft"
+  },
+  {
+   "id": "259243c742ec",
+   "tarih": "2026-11-28",
+   "kaynak": "BleepingComputer",
+   "baslik": "College Board confirms data breach after unauthorized password changes",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "ozet": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+   "grup": "Genel"
   },
   {
    "id": "247568075277",
@@ -654,15 +663,6 @@
    "baslik": "Proxmox 9.3 adds production snapshots for SAN-backed VMs",
    "url": "https://www.helpnetsecurity.com/2026/11/26/proxmox-9-3-adds-production-snapshots-for-san-backed-vms/",
    "ozet": "Proxmox Virtual Environment 9.3 adds production support for snapshots on shared LVM storage over iSCSI and Fibre Channel SANs. The open-source virtualization platform also gives each guest an identity that survives migration, backup and restore. If your VMs sit on a SAN, you can now snapshot them be",
-   "grup": "Genel"
-  },
-  {
-   "id": "aa96116a13ef",
-   "tarih": "2026-11-26",
-   "kaynak": "GBHackers",
-   "baslik": "Hackers Poison GitHub Pull Requests With Malware That Can Steal Developer Passwords",
-   "url": "https://gbhackers.com/github-pull-requests/",
-   "ozet": "A threat actor used rewritten commits in open GitHub pull requests to deliver the PolinRider credential-stealing loader. It targeted AsyncAPI Generator, CircuitVerse and Open Food Facts. None of the account&#8217;s 145 merged pull requests carries the loader, but CircuitVerse&#8217;s CI ran it and p",
    "grup": "Genel"
   },
   {
@@ -3300,96 +3300,6 @@
    "baslik": "Microsoft fixes bug causing Windows black screens, Explorer crashes",
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-bug-causing-windows-black-screens-explorer-crashes/",
    "ozet": "Microsoft has resolved a known issue that was causing black screens, desktop loading issues, and Explorer crashes after installing Windows 11 updates released since August. [...]",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "fac7cd6e29f5",
-   "tarih": "2026-10-14",
-   "kaynak": "BleepingComputer",
-   "baslik": "Microsoft fixes VPN issues caused by September Windows updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-vpn-issues-caused-by-september-windows-updates/",
-   "ozet": "Microsoft has resolved a known issue that caused Always On VPN connection issues after installing the September 2026 Windows 11 security updates. [...]",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "ef61a9283f23",
-   "tarih": "2026-10-14",
-   "kaynak": "The Hacker News",
-   "baslik": "Four-Byte Write and Timing Bug Let Researchers Run Code in Windows SmartScreen Enclave",
-   "url": "https://thehackernews.com/2026/10/four-byte-write-and-timing-bug-let.html",
-   "ozet": "Security researchers ran their own code inside a protected part of Windows that is meant to stay sealed off even when the rest of the computer is taken over. The protected area is a VBS enclave, an isolated slice of memory the operating system uses to guard secrets, and the one they broke into handl",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "b9b58f38aa23",
-   "tarih": "2026-10-14",
-   "kaynak": "SecurityWeek",
-   "baslik": "Microsoft Disrupts Chinese-Language Phishing Market Behind 1B+ Messages",
-   "url": "https://www.securityweek.com/microsoft-disrupts-chinese-language-phishing-market-behind-1b-messages/",
-   "ozet": "Backed by a federal court order, Microsoft and Health-ISAC seized domains powering YAM Store, CoGUI, and Iron Man. The post Microsoft Disrupts Chinese-Language Phishing Market Behind 1B+ Messages appeared first on SecurityWeek.",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "b7b1929554c4",
-   "tarih": "2026-10-14",
-   "kaynak": "The Hacker News",
-   "baslik": "Microsoft Patches Record 1,413 Flaws, Including Exploited Windows Shell Bug",
-   "url": "https://thehackernews.com/2026/10/microsoft-patches-record-1413-flaws.html",
-   "ozet": "Microsoft on Tuesday shattered its own Patch Tuesday record by shipping patches for a whopping 1,413 vulnerabilities, including one that it said has come under active exploitation. These include 1,102 flaws in Windows, 134 in Office, 61 in Developer Tools, 36 in SharePoint Server, and 22 in SQL Serv",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "a7632caf16a4",
-   "tarih": "2026-10-14",
-   "kaynak": "BleepingComputer",
-   "baslik": "Cisco patches new Secure Email Gateway zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisco-patches-actively-exploited-secure-email-gateway-zero-day/",
-   "ozet": "Cisco has patched another actively exploited zero-day flaw in its Secure Email Gateway (SEG) that lets remote unauthenticated attackers execute commands with root privileges. [...]",
-   "grup": "Cisco"
-  },
-  {
-   "id": "976f4f5fb239",
-   "tarih": "2026-10-14",
-   "kaynak": "The Hacker News",
-   "baslik": "Cisco Warns of Active Attacks Exploiting New Critical Secure Email Gateway Vulnerability",
-   "url": "https://thehackernews.com/2026/10/cisco-warns-of-active-attacks.html",
-   "ozet": "Attackers are exploiting a critical flaw in Cisco Secure Email Gateway that lets a sender with no login write files to the appliance's operating system, Cisco&nbsp;said in an advisory&nbsp;on Wednesday. The attacker sends an email with a crafted attachment through the gateway and, if it succeeds, co",
-   "grup": "Cisco"
-  },
-  {
-   "id": "78b0d9b2dfa1",
-   "tarih": "2026-10-14",
-   "kaynak": "The Hacker News",
-   "baslik": "Microsoft Disrupts 3 Phishing Kits Linked to Over 1 Billion Scam Messages",
-   "url": "https://thehackernews.com/2026/10/microsoft-disrupts-3-phishing-kits.html",
-   "ozet": "Microsoft and Health-ISAC, along with the Japan Cybercrime Control Center (JC3) and a coalition of private sector companies, such as Resecurity, Cloudflare, Oracle, Proofpoint, and TRM Labs, announced the disruption of three phishing kits, CoGUI (aka NX or FA), Haozi (aka Phoenix), and Iron Man Syst",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "3c74e6888cec",
-   "tarih": "2026-10-14",
-   "kaynak": "SecurityWeek",
-   "baslik": "Citrix, Fortinet, Ivanti Patch 29 Vulnerabilities Across Their Products",
-   "url": "https://www.securityweek.com/citrix-fortinet-ivanti-patch-29-vulnerabilities-across-their-products/",
-   "ozet": "Critical-severity flaws could lead to authentication bypass, code execution, and sensitive authentication information leaks. The post Citrix, Fortinet, Ivanti Patch 29 Vulnerabilities Across Their Products appeared first on SecurityWeek.",
-   "grup": "Fortinet"
-  },
-  {
-   "id": "1026a5cdf9ba",
-   "tarih": "2026-10-14",
-   "kaynak": "SecurityWeek",
-   "baslik": "Microsoft Patches Record 1,413 Vulnerabilities, Including Exploited Windows Zero-Day",
-   "url": "https://www.securityweek.com/microsoft-patches-record-1413-vulnerabilities-including-exploited-windows-zero-day/",
-   "ozet": "The most important is CVE-2026-96951, a security feature bypass flaw in Windows that has been exploited in the wild. The post Microsoft Patches Record 1,413 Vulnerabilities, Including Exploited Windows Zero-Day appeared first on SecurityWeek.",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "0aa13b1d8369",
-   "tarih": "2026-10-14",
-   "kaynak": "BleepingComputer",
-   "baslik": "Microsoft: Recent Windows updates may trigger Remote Desktop failures",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-recent-windows-updates-may-trigger-remote-desktop-failures/",
-   "ozet": "Microsoft has confirmed that non-admin users may be unable to connect to devices via Remote Desktop after installing recent Windows updates if the \"Administrator protection\" security feature is enabled. [...]",
    "grup": "Microsoft"
   }
  ]
