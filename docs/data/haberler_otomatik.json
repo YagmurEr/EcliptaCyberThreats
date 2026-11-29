@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T02:01:29+00:00",
+ "guncelleme": "2026-11-29T11:52:24+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -53,6 +53,24 @@
   }
  ],
  "haberler": [
+  {
+   "id": "b67267124866",
+   "tarih": "2026-11-29",
+   "kaynak": "Help Net Security",
+   "baslik": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+   "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
+   "ozet": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to",
+   "grup": "Microsoft"
+  },
+  {
+   "id": "8ca8ad8d1113",
+   "tarih": "2026-11-29",
+   "kaynak": "SecurityWeek",
+   "baslik": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+   "ozet": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
   {
    "id": "f9e1d6fceb90",
    "tarih": "2026-11-28",
@@ -655,15 +673,6 @@
    "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
    "ozet": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root. The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek.",
    "grup": "Juniper"
-  },
-  {
-   "id": "bb379b79e74f",
-   "tarih": "2026-11-26",
-   "kaynak": "Help Net Security",
-   "baslik": "Proxmox 9.3 adds production snapshots for SAN-backed VMs",
-   "url": "https://www.helpnetsecurity.com/2026/11/26/proxmox-9-3-adds-production-snapshots-for-san-backed-vms/",
-   "ozet": "Proxmox Virtual Environment 9.3 adds production support for snapshots on shared LVM storage over iSCSI and Fibre Channel SANs. The open-source virtualization platform also gives each guest an identity that survives migration, backup and restore. If your VMs sit on a SAN, you can now snapshot them be",
-   "grup": "Genel"
   },
   {
    "id": "934844eca98d",
