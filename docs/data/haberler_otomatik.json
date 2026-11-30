@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-30T13:32:03+00:00",
+ "guncelleme": "2026-11-30T22:27:44+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -53,6 +53,15 @@
   }
  ],
  "haberler": [
+  {
+   "id": "fe5e955290a4",
+   "tarih": "2026-11-30",
+   "kaynak": "SecurityWeek",
+   "baslik": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+   "ozet": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post &#8216;4HTTP2SHELL&#8217; Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
   {
    "id": "fd7ba62b29f2",
    "tarih": "2026-11-30",
@@ -117,6 +126,15 @@
    "grup": "Microsoft"
   },
   {
+   "id": "d8e35ead02d8",
+   "tarih": "2026-11-30",
+   "kaynak": "Hackread",
+   "baslik": "React2Keys Campaign Steals Over 50,000 Credentials Using React2Shell Flaw",
+   "url": "https://hackread.com/react2keys-steals-50000-credentials-react2shell-flaw/",
+   "ozet": "CloudSEK says React2Keys campaign exploited React2Shell to steal over 50,000 credentials, including cloud and AI keys, from more than 19,000 victims.",
+   "grup": "Genel"
+  },
+  {
    "id": "d8c2747d82f0",
    "tarih": "2026-11-30",
    "kaynak": "GBHackers",
@@ -132,6 +150,15 @@
    "baslik": "SAP stays tight-lipped on breach of its GitHub environment",
    "url": "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/",
    "ozet": "German enterprise software maker SAP is still not sharing details about the breach it suffered last week. &#8220;SAP has identified suspicious activity and promptly implemented the necessary measures to protect its customers and preserve the security of its services. Based on our investigation to da",
+   "grup": "Genel"
+  },
+  {
+   "id": "caa96ee1b481",
+   "tarih": "2026-11-30",
+   "kaynak": "The Hacker News",
+   "baslik": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "ozet": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same m",
    "grup": "Genel"
   },
   {
@@ -180,6 +207,24 @@
    "grup": "Genel"
   },
   {
+   "id": "b5722418d919",
+   "tarih": "2026-11-30",
+   "kaynak": "Help Net Security",
+   "baslik": "AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/",
+   "ozet": "Asking an AI agent with limited safeguards to stop accessing restricted information does little good, since the agent will often treat the warning as a clue and keep looking for another way to retrieve the data, new tests by AI security lab Irregular show. In its write-up, the company argues that fo",
+   "grup": "Genel"
+  },
+  {
+   "id": "b4b4304da442",
+   "tarih": "2026-11-30",
+   "kaynak": "The Hacker News",
+   "baslik": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "ozet": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two",
+   "grup": "Genel"
+  },
+  {
    "id": "b35f31b4ac40",
    "tarih": "2026-11-30",
    "kaynak": "Cybersecurity Dive",
@@ -189,12 +234,39 @@
    "grup": "Genel"
   },
   {
+   "id": "b1fc74a6628a",
+   "tarih": "2026-11-30",
+   "kaynak": "The Hacker News",
+   "baslik": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "ozet": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platform",
+   "grup": "Genel"
+  },
+  {
+   "id": "ae54c5d312b4",
+   "tarih": "2026-11-30",
+   "kaynak": "Hackread",
+   "baslik": "TrojanPony Campaign Uses Notepad++ Updater to Spread MopsStealer",
+   "url": "https://hackread.com/trojanpony-notepad-updater-mopsstealer/",
+   "ozet": "AIR Research Lab found 487 public GitHub repositories carrying the campaign's malicious code, which uses a signed Notepad++ updater to install MopsStealer and steal developer credentials.",
+   "grup": "Genel"
+  },
+  {
    "id": "a884b4e4362a",
    "tarih": "2026-11-30",
    "kaynak": "BleepingComputer",
    "baslik": "Insurance provider Pacific Blue Cross investigates cyberattack",
    "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
    "ozet": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "a4f4766283a1",
+   "tarih": "2026-11-30",
+   "kaynak": "SecurityWeek",
+   "baslik": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+   "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+   "ozet": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek.",
    "grup": "Genel"
   },
   {
@@ -225,12 +297,39 @@
    "grup": "Linux Kernel"
   },
   {
+   "id": "97af748c920c",
+   "tarih": "2026-11-30",
+   "kaynak": "Dark Reading",
+   "baslik": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "ozet": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+   "grup": "Genel"
+  },
+  {
+   "id": "979b01f6c50a",
+   "tarih": "2026-11-30",
+   "kaynak": "Schneier on Security",
+   "baslik": "Will AI Break Cryptography This Week?",
+   "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+   "ozet": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting a",
+   "grup": "Genel"
+  },
+  {
    "id": "9413ce11cce4",
    "tarih": "2026-11-30",
    "kaynak": "SecurityWeek",
    "baslik": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
    "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
    "ozet": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK&#8217;s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
+  {
+   "id": "9120781a14c5",
+   "tarih": "2026-11-30",
+   "kaynak": "BleepingComputer",
+   "baslik": "AI agents can cut security corners—and you wouldn’t even notice",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+   "ozet": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
    "grup": "Genel"
   },
   {
@@ -243,12 +342,30 @@
    "grup": "Genel"
   },
   {
+   "id": "852a324e96ef",
+   "tarih": "2026-11-30",
+   "kaynak": "BleepingComputer",
+   "baslik": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+   "ozet": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+   "grup": "WordPress"
+  },
+  {
    "id": "8447ac01055b",
    "tarih": "2026-11-30",
    "kaynak": "BleepingComputer",
    "baslik": "Com group leader gets 14.5 years for blackmailing young girls",
    "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
    "ozet": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "7ff1590fc720",
+   "tarih": "2026-11-30",
+   "kaynak": "Dark Reading",
+   "baslik": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+   "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+   "ozet": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
    "grup": "Genel"
   },
   {
@@ -270,12 +387,30 @@
    "grup": "Genel"
   },
   {
+   "id": "7813c8af0ad2",
+   "tarih": "2026-11-30",
+   "kaynak": "SecurityWeek",
+   "baslik": "SAT Administrator College Board Breached in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+   "ozet": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
+  {
    "id": "703a875c4d50",
    "tarih": "2026-11-30",
    "kaynak": "GBHackers",
    "baslik": "CERT-In Warns of Unauthenticated SQL Injection Vulnerability in DIGIT Core",
    "url": "https://gbhackers.com/cert-in-warns-of-unauthenticated-sql-injection-vulnerability/",
    "ozet": "India’s Computer Emergency Response Team, CERT-In, has warned of a high-severity SQL injection vulnerability in DIGIT Core v2.9 that could allow a remote attacker to run arbitrary database queries without logging in. Tracked as CVE-2026-136706, the flaw could expose sensitive information or allow un",
+   "grup": "Genel"
+  },
+  {
+   "id": "673003d00dda",
+   "tarih": "2026-11-30",
+   "kaynak": "BleepingComputer",
+   "baslik": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "ozet": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
    "grup": "Genel"
   },
   {
@@ -297,12 +432,39 @@
    "grup": "Genel"
   },
   {
+   "id": "5b29f335800f",
+   "tarih": "2026-11-30",
+   "kaynak": "Dark Reading",
+   "baslik": "The CISO's Evolving Role: From Risk to Resilience",
+   "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+   "ozet": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+   "grup": "Genel"
+  },
+  {
    "id": "5a4f049b3e42",
    "tarih": "2026-11-30",
    "kaynak": "Hackread",
    "baslik": "Android Malware Sold on Telegram Uses Fake Screens to Steal Bank Logins",
    "url": "https://hackread.com/android-telegram-fake-screens-steal-bank-logins/",
    "ozet": "Android malware sold on Telegram uses fake banking screens to steal PINs and gives buyers remote control of infected phones, CloudSEK researchers say.",
+   "grup": "Genel"
+  },
+  {
+   "id": "54d68ac6d42f",
+   "tarih": "2026-11-30",
+   "kaynak": "BleepingComputer",
+   "baslik": "Turnitin confirms student data exposed in education platform breach",
+   "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "ozet": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "54346e3ca581",
+   "tarih": "2026-11-30",
+   "kaynak": "Dark Reading",
+   "baslik": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+   "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+   "ozet": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
    "grup": "Genel"
   },
   {
@@ -369,12 +531,39 @@
    "grup": "WordPress"
   },
   {
+   "id": "20a4663b755e",
+   "tarih": "2026-11-30",
+   "kaynak": "Dark Reading",
+   "baslik": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+   "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "ozet": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+   "grup": "Genel"
+  },
+  {
    "id": "1a7aa26c3e91",
    "tarih": "2026-11-30",
    "kaynak": "The Hacker News",
    "baslik": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
    "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
    "ozet": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory c",
+   "grup": "Genel"
+  },
+  {
+   "id": "159ce0fc46d8",
+   "tarih": "2026-11-30",
+   "kaynak": "The Hacker News",
+   "baslik": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "ozet": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been ar",
+   "grup": "Genel"
+  },
+  {
+   "id": "10ca47fba73d",
+   "tarih": "2026-11-30",
+   "kaynak": "Cybersecurity Dive",
+   "baslik": "1Password says hacker breached employee GitHub account and stole limited customer data",
+   "url": "https://www.cybersecuritydive.com/news/1password-hacker-breached-employee-github-account/875855/",
+   "ozet": "The password management company confirms that source code was compromised, but says customer vaults are secure.",
    "grup": "Genel"
   },
   {
@@ -484,186 +673,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
    "ozet": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
    "grup": "Microsoft"
-  },
-  {
-   "id": "259243c742ec",
-   "tarih": "2026-11-28",
-   "kaynak": "BleepingComputer",
-   "baslik": "College Board confirms data breach after unauthorized password changes",
-   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "ozet": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-   "grup": "Genel"
-  },
-  {
-   "id": "247568075277",
-   "tarih": "2026-11-28",
-   "kaynak": "GBHackers",
-   "baslik": "Hong Kong’s Octopus Payment System Hit by Cyberattack, Exposing Data of Nearly 30,000 Customers and Merchants",
-   "url": "https://gbhackers.com/hong-kongs-octopus-payment-system-cyberattack/",
-   "ozet": "Octopus Cards Limited, the Hong Kong smart-card and payments operator, has confirmed a cyberattack that exfiltrated personal data tied to about 7,500 individual customers and contact records for roughly 22,000 merchants. The company detected the intrusion on Friday morning and immediately activated ",
-   "grup": "Genel"
-  },
-  {
-   "id": "f3610c714630",
-   "tarih": "2026-11-27",
-   "kaynak": "GBHackers",
-   "baslik": "Hackers Hide Malware as Google Sheets to Secretly Read Your Gmail Messages",
-   "url": "https://gbhackers.com/secret-gmail-access/",
-   "ozet": "Remus Stealer&#8217;s operators are advertising a way to open a victim&#8217;s Gmail inbox directly from a stolen-device record. They claim access survives password changes and session revocation. The evidence points to a mailbox-access workflow built into an infostealer service. It does not show a ",
-   "grup": "Genel"
-  },
-  {
-   "id": "f01224df1f54",
-   "tarih": "2026-11-27",
-   "kaynak": "The Hacker News",
-   "baslik": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-   "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-   "ozet": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has b",
-   "grup": "Genel"
-  },
-  {
-   "id": "e1ccd20a1f2e",
-   "tarih": "2026-11-27",
-   "kaynak": "Help Net Security",
-   "baslik": "Product showcase: Norton helps Claude users uncover the telltale signs of fraud",
-   "url": "https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/",
-   "ozet": "The Norton connector for Claude brings the company&#8217;s Genie AI-powered scam detection capabilities into the chatbot. Users can submit suspicious emails, text messages, screenshots, and links for analysis, as well as ask questions about cybersecurity, privacy, and identity protection. The integr",
-   "grup": "Genel"
-  },
-  {
-   "id": "dbbb76208305",
-   "tarih": "2026-11-27",
-   "kaynak": "GBHackers",
-   "baslik": "Hackers Steal Military Files and 19GB of Government Documents in Southeast Asia",
-   "url": "https://gbhackers.com/military-files-exposed/",
-   "ozet": "A Vietnam-linked threat actor tracked as WeaveLotus breached government, military and legislative bodies in Thailand and the Philippines. It took gigabytes of internal documents, project plans and credentials, according to the SOCRadar Threat Research Unit (STRU). STRU confirmed five intrusions acro",
-   "grup": "Genel"
-  },
-  {
-   "id": "db4a5f90bd41",
-   "tarih": "2026-11-27",
-   "kaynak": "SecurityWeek",
-   "baslik": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-   "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-   "ozet": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWee",
-   "grup": "Genel"
-  },
-  {
-   "id": "cd9144b6b215",
-   "tarih": "2026-11-27",
-   "kaynak": "Hackread",
-   "baslik": "Fake Car Diagnostic Tools on GitHub Target Repair Shops with Malware",
-   "url": "https://hackread.com/fake-car-diagnostic-tools-github-repair-shops-malware/",
-   "ozet": "16 fake GitHub repositories were found using real automotive code and AI-written READMEs to lure technicians into installing malware that could steal automaker logins.",
-   "grup": "Genel"
-  },
-  {
-   "id": "ca0dc6333c11",
-   "tarih": "2026-11-27",
-   "kaynak": "Help Net Security",
-   "baslik": "AI raises new questions about what penetration testing proves",
-   "url": "https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/",
-   "ozet": "AI is becoming an established part of threat-led penetration testing (TLPT), with 81% of surveyed providers using the technology beyond experimentation, according to research from CREST. The study, AI and the Future of Threat-Led Penetration Testing: Capability, Control and Credible Assurance, draws",
-   "grup": "Genel"
-  },
-  {
-   "id": "c51ad7ce4d32",
-   "tarih": "2026-11-27",
-   "kaynak": "SecurityWeek",
-   "baslik": "Hex Package Manager Warns of Potential Data Breach",
-   "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-   "ozet": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek.",
-   "grup": "Genel"
-  },
-  {
-   "id": "c50ded1a2a68",
-   "tarih": "2026-11-27",
-   "kaynak": "Schneier on Security",
-   "baslik": "Recent Outages Have Economic Causes",
-   "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-   "ozet": "This essay originally appeared in The Guardian. It&#8217;s an expanded version of the one I posted as &#8220;We Get the Infrastructure We Pay For.&#8221; It&#8217;s been a bad week for our computerized infrastructure. We&#8217;ve seen outages at Microsoft, the FAA, a handful of banks, United Airline",
-   "grup": "Genel"
-  },
-  {
-   "id": "c33ac200edb1",
-   "tarih": "2026-11-27",
-   "kaynak": "BleepingComputer",
-   "baslik": "pCloud confirms password manager hack after suspicious login alerts",
-   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-   "ozet": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-   "grup": "Genel"
-  },
-  {
-   "id": "bdba96d745bb",
-   "tarih": "2026-11-27",
-   "kaynak": "The Hacker News",
-   "baslik": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-   "ozet": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, w",
-   "grup": "Genel"
-  },
-  {
-   "id": "b9e90b8f1708",
-   "tarih": "2026-11-27",
-   "kaynak": "GBHackers",
-   "baslik": "Critical Erlang/OTP Vulnerability Allows Hackers to Bypass TLS Certificate Authentication",
-   "url": "https://gbhackers.com/critical-erlang-otp-vulnerability/",
-   "ozet": "A critical vulnerability has been identified in the Erlang/OTP SSL application that affects TLS 1.2 clients. This vulnerability allows these clients to complete a handshake without properly authenticating the server, even when certificate verification is enabled. Tracked as CVE-2026-124286, this fla",
-   "grup": "Genel"
-  },
-  {
-   "id": "b8a16488b439",
-   "tarih": "2026-11-27",
-   "kaynak": "GBHackers",
-   "baslik": "Tor Browser 15.0.23 Released With Fixes for Security Bypass Vulnerabilities",
-   "url": "https://gbhackers.com/tor-browser-15-0-23-released/",
-   "ozet": "The Tor Project released Tor Browser version 15.0.23, addressed two vulnerabilities that allowed WebAssembly to run despite restrictions imposed by the browser’s Safer security level. The update also included security patches from Mozilla and upgraded the NoScript extension across all platforms. An ",
-   "grup": "Genel"
-  },
-  {
-   "id": "b51246981f58",
-   "tarih": "2026-11-27",
-   "kaynak": "Cybersecurity Dive",
-   "baslik": "SAP investigates suspected attack impacting source code",
-   "url": "https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/",
-   "ozet": "The software giant is responding to a breach that allowed unknown attackers to gain access to its GitHub environment.",
-   "grup": "Genel"
-  },
-  {
-   "id": "ad4f320d556c",
-   "tarih": "2026-11-27",
-   "kaynak": "GBHackers",
-   "baslik": "GitHub RCE Vulnerability Allows Hackers to Compromise Servers With a Single Git Push Command",
-   "url": "https://gbhackers.com/github-rce-vulnerability/",
-   "ozet": "A serious vulnerability in GitHub&#8217;s internal Git infrastructure allowed an authenticated user to execute arbitrary commands on the server while processing a single git push. This flaw, identified as CVE-2026-3854, impacted GitHub.com, GitHub Enterprise Cloud, and self-hosted GitHub Enterprise ",
-   "grup": "Genel"
-  },
-  {
-   "id": "9d50b35a1da0",
-   "tarih": "2026-11-27",
-   "kaynak": "GBHackers",
-   "baslik": "Fake Telegram Job Ads Linked to Espionage Recruitment and Paid Arson Offers",
-   "url": "https://gbhackers.com/fake-telegram-job-ads/",
-   "ozet": "A Telegram network that mixes ordinary-looking job ads with overt intelligence recruitment and paid-crime offers. They tracked 88 accounts that published 3,089 recruitment posts between August 2024 and October 2026. The posts appeared in communities across Israel, the Gulf states, the UK and the US.",
-   "grup": "Genel"
-  },
-  {
-   "id": "9a5641a98b22",
-   "tarih": "2026-11-27",
-   "kaynak": "Schneier on Security",
-   "baslik": "Friday Squid Blogging: Giant Squid in Newfoundland",
-   "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
-   "ozet": "The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
-   "grup": "Genel"
-  },
-  {
-   "id": "99bc87f8212c",
-   "tarih": "2026-11-27",
-   "kaynak": "The Hacker News",
-   "baslik": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-   "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-   "ozet": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs direct",
-   "grup": "Genel"
   },
   {
    "id": "7b714952d08e",
