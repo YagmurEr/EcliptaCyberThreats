@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T17:44:57+00:00",
+ "guncelleme": "2026-11-30T02:41:10+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -43,8 +43,7 @@
   },
   {
    "kaynak": "Hackread",
-   "durum": "ok",
-   "adet": 10
+   "durum": "hata"
   },
   {
    "kaynak": "SOC Prime",
@@ -3282,33 +3281,6 @@
    "baslik": "Microsoft Patches Two Dozen RCE Flaws in Office",
    "url": "https://www.securityweek.com/microsoft-patches-two-dozen-rce-flaws-in-office/",
    "ozet": "In addition to RCE flaws, Microsoft fixed multiple information disclosure bugs and a security bypass issue in Office. The post Microsoft Patches Two Dozen RCE Flaws in Office appeared first on SecurityWeek.",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "8bed3c35c1a5",
-   "tarih": "2026-10-15",
-   "kaynak": "SecurityWeek",
-   "baslik": "Cisco Warns of Exploited Secure Email Gateway Vulnerability",
-   "url": "https://www.securityweek.com/cisco-warns-of-exploited-secure-email-gateway-vulnerability/",
-   "ozet": "Unauthenticated, remote attackers could write arbitrary files to the operating system and execute commands with root privileges. The post Cisco Warns of Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek.",
-   "grup": "Cisco"
-  },
-  {
-   "id": "80cf54be1286",
-   "tarih": "2026-10-15",
-   "kaynak": "BleepingComputer",
-   "baslik": "Microsoft: Windows Server 2022 reached end of mainstream support",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2022-reached-end-of-mainstream-support/",
-   "ozet": "Microsoft announced that Windows Server 2022 has reached the end of mainstream support and will remain in extended support until October 2031. [...]",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "080d6dd1dc1f",
-   "tarih": "2026-10-15",
-   "kaynak": "BleepingComputer",
-   "baslik": "Microsoft fixes bug causing Windows black screens, Explorer crashes",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-bug-causing-windows-black-screens-explorer-crashes/",
-   "ozet": "Microsoft has resolved a known issue that was causing black screens, desktop loading issues, and Explorer crashes after installing Windows 11 updates released since August. [...]",
    "grup": "Microsoft"
   }
  ]
