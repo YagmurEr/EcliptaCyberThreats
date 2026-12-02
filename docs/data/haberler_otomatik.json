@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-01T20:57:40+00:00",
+ "guncelleme": "2026-12-02T06:50:38+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -54,6 +54,78 @@
  ],
  "haberler": [
   {
+   "id": "fc3abd9552ec",
+   "tarih": "2026-12-02",
+   "kaynak": "GBHackers",
+   "baslik": "WhatsApp Makes iOS Updates Mandatory to Protect Users From Account Takeover Attacks",
+   "url": "https://gbhackers.com/whatsapp-makes-ios-updates-mandatory/",
+   "ozet": "WhatsApp is making iOS updates mandatory for users with vulnerable iPhone software after its security teams discovered malware that can compromise devices and take over accounts. In a November 2026 advisory, the company announced that it will log users out if it detects signs of account compromise. ",
+   "grup": "Genel"
+  },
+  {
+   "id": "ee805b390192",
+   "tarih": "2026-12-02",
+   "kaynak": "Help Net Security",
+   "baslik": "If you can’t patch a medical device, change everything around it",
+   "url": "https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/",
+   "ozet": "In this Help Net Security interview, Davy Preuveneers, Innovation Manager at KU Leuven, compares how banks and hospitals handle security. Banks add friction to protect customers from AI-written phishing, while hospitals relax controls so clinicians are never locked out of patient records. He looks b",
+   "grup": "Genel"
+  },
+  {
+   "id": "dc2861bf17d4",
+   "tarih": "2026-12-02",
+   "kaynak": "GBHackers",
+   "baslik": "Node.js 24.23.0 Released With Enhanced HTTP Header Validation and Security Improvements",
+   "url": "https://gbhackers.com/node-js-24-23-0-released/",
+   "ozet": "Node.js released version 24.23.0 on November 30, 2026, adding two HTTP header validation helpers and hardening several parts of the JavaScript runtime. The update is part of the Krypton long-term support branch. It includes changes to TLS hostname checks, network blocklists, and imports for performa",
+   "grup": "Genel"
+  },
+  {
+   "id": "b11eac8baa05",
+   "tarih": "2026-12-02",
+   "kaynak": "GBHackers",
+   "baslik": "Microsoft Warns AI-Assisted Hackers Are Targeting Linux Servers to Access Sensitive Data",
+   "url": "https://gbhackers.com/ai-assisted-linux-attacks/",
+   "ozet": "An intrusion at an internet service provider (ISP) where fast, adaptive activity across Linux systems was consistent with AI-assisted orchestration. Investigators tied the operation&#8217;s infrastructure to a threat actor–controlled instance of CyberStrikeAI, an AI-native platform built for authori",
+   "grup": "Microsoft"
+  },
+  {
+   "id": "98f3d2e47d53",
+   "tarih": "2026-12-02",
+   "kaynak": "GBHackers",
+   "baslik": "Australia’s Central Bank Warns of AI-Powered Cyberattacks Threatening Banking and Payment Systems",
+   "url": "https://gbhackers.com/australias-central-bank-warns-of-ai-powered-cyberattacks/",
+   "ozet": "The Reserve Bank of Australia (RBA) has warned that AI-powered cyberattacks could threaten financial stability if they disrupt the systems banks use to send payments, settle transactions or access cash. The Sydney Banking and Financial Stability Conference, Deputy Head of Financial Stability Clare N",
+   "grup": "Microsoft"
+  },
+  {
+   "id": "95563ffd336e",
+   "tarih": "2026-12-02",
+   "kaynak": "Help Net Security",
+   "baslik": "Two device types account for more than 93% of targeted IoT attacks",
+   "url": "https://www.helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report/",
+   "ozet": "Zscaler blocked more than 7.4 million malware transactions involving Internet of Things (IoT) devices from September 2025 through August 2026, according to its 2026 ThreatLabz report. Routers and cameras accounted for more than 93% of attacks aimed at specific devices in the analyzed customer data. ",
+   "grup": "Genel"
+  },
+  {
+   "id": "4091c0ed7e92",
+   "tarih": "2026-12-02",
+   "kaynak": "GBHackers",
+   "baslik": "GreedyRat Malware Hijacks 450,000 Android TV Boxes to Sell Internet Access",
+   "url": "https://gbhackers.com/greedyrat-malware-campaign/",
+   "ozet": "A newly documented botnet called GreedyRat has compromised hundreds of thousands of Android TV boxes. It sells the victims&#8217; bandwidth through commercial proxy platforms and rents out cloud phones built on the hijacked hardware. XLab&#8217;s threat system captured an ELF sample named &#8220;dae",
+   "grup": "Genel"
+  },
+  {
+   "id": "3a51881186ac",
+   "tarih": "2026-12-02",
+   "kaynak": "The Hacker News",
+   "baslik": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "ozet": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shell",
+   "grup": "Microsoft"
+  },
+  {
    "id": "ffb1310ae17e",
    "tarih": "2026-12-01",
    "kaynak": "BleepingComputer",
@@ -87,6 +159,15 @@
    "baslik": "Xerox replacing UK printer QR labels after old domain serves porn",
    "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
    "ozet": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "ef90db223412",
+   "tarih": "2026-12-01",
+   "kaynak": "Dark Reading",
+   "baslik": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+   "ozet": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
    "grup": "Genel"
   },
   {
@@ -187,6 +268,15 @@
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
    "ozet": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
    "grup": "Microsoft"
+  },
+  {
+   "id": "b685aab28bc3",
+   "tarih": "2026-12-01",
+   "kaynak": "BleepingComputer",
+   "baslik": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "ozet": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+   "grup": "Genel"
   },
   {
    "id": "b05bf7cff1fd",
@@ -330,6 +420,15 @@
    "baslik": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
    "ozet": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise y",
+   "grup": "Genel"
+  },
+  {
+   "id": "72274d0d1f77",
+   "tarih": "2026-12-01",
+   "kaynak": "Hackread",
+   "baslik": "The Art of Making Digital Stories Feel Real: A New Era of AI-Powered Audio Production",
+   "url": "https://hackread.com/art-of-making-digital-stories-ai-audio-production/",
+   "ozet": "See how Seed Audio 1.5 uses AI to generate dialogue, background sounds and sound effects for videos from text prompts, reference audio or video clips.",
    "grup": "Genel"
   },
   {
@@ -594,75 +693,12 @@
    "grup": "Genel"
   },
   {
-   "id": "04125147d070",
+   "id": "0e2edf667d8d",
    "tarih": "2026-12-01",
-   "kaynak": "Hackread",
-   "baslik": "CISA Warns AI Agents Are Speeding Up Attacks on US Agencies",
-   "url": "https://hackread.com/cisa-urges-agencies-patch-ai-agents-speed-up-attacks/",
-   "ozet": "CISA warns that hackers are using AI agents to speed up attacks on U.S. agencies and critical infrastructure and urges organisations to patch systems.",
-   "grup": "Genel"
-  },
-  {
-   "id": "fe5e955290a4",
-   "tarih": "2026-11-30",
-   "kaynak": "SecurityWeek",
-   "baslik": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
-   "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-   "ozet": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post &#8216;4HTTP2SHELL&#8217; Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
-   "grup": "Genel"
-  },
-  {
-   "id": "fd7ba62b29f2",
-   "tarih": "2026-11-30",
-   "kaynak": "GBHackers",
-   "baslik": "Critical RubyGems Registry Vulnerability Enables Remote Code Execution via YAML Deserialization",
-   "url": "https://gbhackers.com/critical-rubygems-registry-vulnerability/",
-   "ozet": "RubyGems.org disclosed a critical vulnerability in its package upload service that allowed an authenticated account with a publishing API key to reach a vulnerable metadata parser without owning an existing gem. Maintainers demonstrated remote code execution in local testing on Ruby 4.0.9, but did n",
-   "grup": "Genel"
-  },
-  {
-   "id": "f4a18e057393",
-   "tarih": "2026-11-30",
-   "kaynak": "The Hacker News",
-   "baslik": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-   "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "ozet": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects hav",
-   "grup": "Genel"
-  },
-  {
-   "id": "f2a82614b2cb",
-   "tarih": "2026-11-30",
-   "kaynak": "Help Net Security",
-   "baslik": "Building a SOC team that stays means giving analysts a career path",
-   "url": "https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/",
-   "ozet": "In this Help Net Security video, Doron Davidson, General Manager of CyberProof, explains how to build a SOC team people stay on. He says retention is not mainly an HR problem. Analysts leave when they stop learning, stop growing, or lose trust in management. Davidson describes three stages. First, i",
-   "grup": "Genel"
-  },
-  {
-   "id": "ee8480479040",
-   "tarih": "2026-11-30",
-   "kaynak": "GBHackers",
-   "baslik": "Jagex Security Breach Exposes RuneScape Player Accounts to Credential Theft Risks",
-   "url": "https://gbhackers.com/jagex-security-breach/",
-   "ozet": "Jagex disclosed unauthorized access to some of its systems on November 28, 2026, warning that attackers may have accessed RuneScape players’ email addresses, password hashes, and authenticator token information. The company said it contained the intrusion, temporarily took login servers offline, and",
-   "grup": "Genel"
-  },
-  {
-   "id": "ed17a99845d9",
-   "tarih": "2026-11-30",
-   "kaynak": "Help Net Security",
-   "baslik": "RuneScape maker Jagex confirms breach, resets authentication tokens",
-   "url": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/",
-   "ozet": "Jagex, the studio behind the popular fantasy multiplayer game RuneScape and the Old School RuneScape version, confirmed that users&#8217; account information may have been accessed by attackers. More specifically, the potentially accessed information includes email addresses, hashed passwords, and a",
-   "grup": "Genel"
-  },
-  {
-   "id": "e8786a8927fc",
-   "tarih": "2026-11-30",
-   "kaynak": "BleepingComputer",
-   "baslik": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-   "ozet": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+   "kaynak": "Dark Reading",
+   "baslik": "Canada Spots AI Threats to Government Networks",
+   "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "ozet": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
    "grup": "Genel"
   },
   {
@@ -673,15 +709,6 @@
    "url": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
    "ozet": "A previously undocumented phishing kit called MadApe is giving its operators access to Microsoft 365 accounts without collecting a password on any of its phishing pages, Group-IB&#8217;s threat intelligence team has revealed. The kit abuses Microsoft&#8217;s Device Code authentication. If the sign-i",
    "grup": "Microsoft"
-  },
-  {
-   "id": "d8e35ead02d8",
-   "tarih": "2026-11-30",
-   "kaynak": "Hackread",
-   "baslik": "React2Keys Campaign Steals Over 50,000 Credentials Using React2Shell Flaw",
-   "url": "https://hackread.com/react2keys-steals-50000-credentials-react2shell-flaw/",
-   "ozet": "CloudSEK says React2Keys campaign exploited React2Shell to steal over 50,000 credentials, including cloud and AI keys, from more than 19,000 victims.",
-   "grup": "Genel"
   },
   {
    "id": "d8c2747d82f0",
@@ -3354,33 +3381,6 @@
    "baslik": "ConnectWise Suspends Cloud Backup After Attackers Compromise Microsoft 365 Tenants",
    "url": "https://thehackernews.com/2026/10/connectwise-suspends-cloud-backup-after.html",
    "ozet": "ConnectWise on Saturday said it has disabled seven ConnectWise application identities as it continues its investigation into an incident in which unknown threat actors obtained unauthorized access to the application identities and compromised Microsoft 365 tenants. The disabled identities are listed",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "b3dabcb4d0c0",
-   "tarih": "2026-10-17",
-   "kaynak": "The Hacker News",
-   "baslik": "Hackers Use Compromised ConnectWise Credential to Sign In to 173 Microsoft 365 Tenants",
-   "url": "https://thehackernews.com/2026/10/hackers-use-compromised-connectwise.html",
-   "ozet": "Cybersecurity researchers are sounding the alarm related to an active campaign in which unknown threat actors are abusing a compromised Microsoft 365 (M365) credential belonging to ConnectWise Cloud Backup (formerly SkyKick) to gain unauthorized access to customers' M365 environments. ConnectWise Cl",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "74a44f824ba0",
-   "tarih": "2026-10-17",
-   "kaynak": "BleepingComputer",
-   "baslik": "Hackers breach Microsoft 365 tenants via ConnectWise supply-chain attack",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-365-tenants-via-connectwise-supply-chain-attack/",
-   "ozet": "ConnectWise has shut down customer access to its Cloud Backup service (formerly SkyKick Cloud Backup) after hackers accessed application identities and compromised Microsoft 365 tenants. [...]",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "1fae9cde44bf",
-   "tarih": "2026-10-17",
-   "kaynak": "The Hacker News",
-   "baslik": "MALFEX npm Package 'imgdecode' Hides Shellcode Loader in Windows Native Addon",
-   "url": "https://thehackernews.com/2026/10/malfex-npm-package-imgdecode-hides.html",
-   "ozet": "Cybersecurity researchers have discovered a malicious npm package that's part of a recently disclosed software supply chain attack campaign dubbed MALFEX. The package, named \"imgdecode,\" was uploaded to the package registry on September 30, 2026, by a user named \"malfexteste8.\" It has been downloade",
    "grup": "Microsoft"
   }
  ]
