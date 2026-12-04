@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T04:11:52+00:00",
+ "guncelleme": "2026-12-04T08:43:55+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -54,12 +54,174 @@
  ],
  "haberler": [
   {
+   "id": "f826bc33c8c8",
+   "tarih": "2026-12-04",
+   "kaynak": "The Hacker News",
+   "baslik": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "ozet": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be annou",
+   "grup": "Genel"
+  },
+  {
+   "id": "e4c28b463b9e",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "Woolworths discloses data breach affecting 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "ozet": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "d90d73473f8a",
+   "tarih": "2026-12-04",
+   "kaynak": "The Hacker News",
+   "baslik": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "ozet": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five o",
+   "grup": "Genel"
+  },
+  {
    "id": "c7c62d4ce62d",
    "tarih": "2026-12-04",
    "kaynak": "BleepingComputer",
    "baslik": "DoorDash discloses data breach caused by AI-powered cyberattack",
    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
    "ozet": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "b37c91ca654f",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "EU Warns Meta Over Deceptive Ads Exposing Users to Severe Financial Losses",
+   "url": "https://gbhackers.com/eu-warns-meta-over-deceptive-ads-exposing-users/",
+   "ozet": "The European Commission said on December 3 that it had preliminarily found Meta in breach of the EU’s Digital Services Act for failing to adequately assess and mitigate the risk of scam advertisements on Facebook and Instagram. Investigators said millions of deceptive ads generated billions of impre",
+   "grup": "Genel"
+  },
+  {
+   "id": "ab14d9714c71",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
+   "ozet": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Lin",
+   "grup": "Genel"
+  },
+  {
+   "id": "a2915dd51667",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "AWS Warns Hackers Could Steal Cloud Credentials Through Exposed AI Servers as Attacks Surge",
+   "url": "https://gbhackers.com/ai-server-attacks/",
+   "ozet": "Amazon Web Services says internet-exposed AI infrastructure is now the fastest-growing target for threat actors. MadPot honeypot network recorded an AI agent running an autonomous intrusion attempt in under 13 minutes. The findings come from a 12-month review of sensor activity. Self-hosted inferenc",
+   "grup": "Genel"
+  },
+  {
+   "id": "9c0c2d343bf6",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Best Antivirus Software for the Healthcare Sector: Top 10 (2027)",
+   "url": "https://gbhackers.com/best-antivirus-software-healthcare/",
+   "ozet": "The verdict up front: healthcare antivirus has a harder job than almost any other sector. It must protect electronic protected health information (ePHI) under HIPAA, shield legacy clinical systems that cannot be patched, coexist with thousands of connected medical devices, and above all never disrup",
+   "grup": "Genel"
+  },
+  {
+   "id": "924e41f241bd",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "ozet": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "853187f21bfe",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
+   "ozet": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. He says hospitals must put availability and integrity first, because downtime or altered records can",
+   "grup": "Genel"
+  },
+  {
+   "id": "6f4543fb6600",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Microsoft 365 Copilot Vulnerabilities Allow Hackers to Steal Sensitive Data Without User Interaction",
+   "url": "https://gbhackers.com/microsoft-365-copilot-vulnerabilities/",
+   "ozet": "Researchers disclosed three vulnerabilities in Microsoft 365 Copilot that allowed researchers to extract confidential organizational data without the user opening a malicious email or clicking a link. The findings, collectively dubbed ReLeak, show how an ordinary Copilot request could trigger unauth",
+   "grup": "Microsoft"
+  },
+  {
+   "id": "630ed2d8efc6",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Multiple OpenVPN Vulnerabilities Let Hackers Crash VPN Servers and Gain Root Privileges",
+   "url": "https://gbhackers.com/multiple-openvpn-vulnerabilities/",
+   "ozet": "OpenVPN has released version 2.7.10 to address three vulnerabilities in its open-source VPN software. One flaw can crash a VPN server, another can consume CPU resources during the TLS handshake, and a third affects the DNS configuration helper on non-Windows platforms. The OpenVPN 2.7.10 release not",
+   "grup": "Genel"
+  },
+  {
+   "id": "62acfdf6f69c",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Internet Society Foundation Awards $3.85 Million to Strengthen Cybersecurity Worldwide",
+   "url": "https://gbhackers.com/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/",
+   "ozet": "Washington DC, United States, December 3rd, 2026, CyberNewswire Common Good Cyber Fund grants will support 14 organizations protecting communities and strengthening critical Internet infrastructure. The Internet Society Foundation today announced $3.85 million in new two-year grants through its Comm",
+   "grup": "Genel"
+  },
+  {
+   "id": "5ca4742a2b7c",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "IRAHook RAT Hidden in Fake UnoPlay Game Could Steal Passwords and Control Windows PCs",
+   "url": "https://gbhackers.com/fake-unoplay-game/",
+   "ozet": "A fake UnoPlay game client that delivers IRAHook, a Java-based remote access trojan and stealer. The lure is the Uno card game, which has more than 100 million downloads in its original form. The installer, UnoPlay-Setup-1.0.0.exe, is built as an Electron application, the same framework behind Disco",
+   "grup": "Microsoft"
+  },
+  {
+   "id": "5623203eba91",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "AI has ended the assumption that an obscure OT device is a safe one",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
+   "ozet": "Devices reachable from the internet became the fastest-growing way into industrial networks this year, named as an initial attack vector by 44% compared with 33% in 2025, according to the SANS Institute&#8217;s 2026 survey on AI threats to OT and IC security. The survey also found that 39% had seen ",
+   "grup": "Genel"
+  },
+  {
+   "id": "364b978cc5a3",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
+   "ozet": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The Patch Apocalypse is here Last month we saw 1,093 CVEs reported, b",
+   "grup": "Genel"
+  },
+  {
+   "id": "1e6bab83f990",
+   "tarih": "2026-12-04",
+   "kaynak": "SecurityWeek",
+   "baslik": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+   "ozet": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
+  {
+   "id": "0d4472641e74",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "21-Year-Old Linux Kernel Flaw Lets Hackers Bypass Firewalls and Reach Restricted Services",
+   "url": "https://gbhackers.com/21-year-old-linux-kernel-flaw/",
+   "ozet": "A vulnerability in the Linux kernel’s Netfilter subsystem can let remote attackers bypass stateful firewall rules and send traffic to services that administrators intended to keep restricted. The flaw, tracked as CVE-2026-139281, affects how Linux reassembles IPv6 fragments and classifies the result",
+   "grup": "Linux Kernel"
+  },
+  {
+   "id": "00eb51171ea8",
+   "tarih": "2026-12-04",
+   "kaynak": "The Hacker News",
+   "baslik": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "ozet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing ",
    "grup": "Genel"
   },
   {
@@ -540,60 +702,6 @@
    "grup": "Genel"
   },
   {
-   "id": "7713251e8a62",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "ozet": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit ",
-   "grup": "Genel"
-  },
-  {
-   "id": "7545287f0d70",
-   "tarih": "2026-12-03",
-   "kaynak": "BleepingComputer",
-   "baslik": "American Bar Association battles AI-powered cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "ozet": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-   "grup": "Genel"
-  },
-  {
-   "id": "7479e0d753c9",
-   "tarih": "2026-12-03",
-   "kaynak": "Cybersecurity Dive",
-   "baslik": "Foxconn confirms cyberattack following threat actor breach claim",
-   "url": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/",
-   "ozet": "The electronics manufacturer said the incident will have no material impact on operations or finances.",
-   "grup": "Genel"
-  },
-  {
-   "id": "7314e865e7f2",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-   "ozet": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher D",
-   "grup": "Genel"
-  },
-  {
-   "id": "70f64e77ace2",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "Wireshark 5.0.0 Released With Process-Level Packet Tracking and Enhanced Network Traffic Analysis",
-   "url": "https://gbhackers.com/wireshark-5-0-0-released/",
-   "ozet": "Wireshark 5.0.0 can now show which application on a Windows, Linux, or macOS machine sent or received a packet. The Wireshark project announced the release on December 2, opening the 5.0 branch with process tracking that helps investigators answer a question an IP address alone cannot resolve. Wires",
-   "grup": "Genel"
-  },
-  {
-   "id": "70ecd838af93",
-   "tarih": "2026-12-03",
-   "kaynak": "Hackread",
-   "baslik": "Hackers Target Europe’s Hospitality Sector with Lunex Stealer",
-   "url": "https://hackread.com/hackers-europe-hospitality-sector-lunex-stealer/",
-   "ozet": "Lunex Stealer targets European hospitality businesses with a Windows script to steal saved browser passwords and hijack active sessions on victim PCs.",
-   "grup": "Genel"
-  },
-  {
    "id": "68f1347e8648",
    "tarih": "2026-12-03",
    "kaynak": "Hackread",
@@ -612,33 +720,6 @@
    "grup": "Microsoft"
   },
   {
-   "id": "6107bed1cb4b",
-   "tarih": "2026-12-03",
-   "kaynak": "Dark Reading",
-   "baslik": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
-   "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-   "ozet": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-   "grup": "Genel"
-  },
-  {
-   "id": "5946b674dcf4",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "Cycode pairs AI pentesting with automated fixes for app and API flaws",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/cycode-offensive-security/",
-   "ozet": "Cycode has announced its Offensive Security module, headlined by Cycode Red, its new agentic pentesting capability. Built within the Cycode Complete Platform that provides enterprises a path towards a zero-defect model through find, prioritize, prove, and fix, Cycode&#8217;s Offensive Security adds ",
-   "grup": "Genel"
-  },
-  {
-   "id": "5747370b7bdc",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "CrushMFT 27 replaces CrushFTP 12 with a security-first rebuild",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/crushmft-27-released/",
-   "ozet": "The team behind CrushFTP released CrushMFT 27, a rebuilt managed file transfer server that takes the place of a CrushFTP 12 release. CrushFTP 11 gets security fixes until December 1, 2028, which gives users two years to move. Partners keep connecting with the same SFTP clients, and users keep their ",
-   "grup": "Genel"
-  },
-  {
    "id": "52f54d8d9db3",
    "tarih": "2026-12-03",
    "kaynak": "BleepingComputer",
@@ -646,60 +727,6 @@
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
    "ozet": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
    "grup": "Microsoft"
-  },
-  {
-   "id": "47ce23f970db",
-   "tarih": "2026-12-03",
-   "kaynak": "BleepingComputer",
-   "baslik": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-   "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-   "ozet": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-   "grup": "Genel"
-  },
-  {
-   "id": "447922ab9218",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "Germany puts €464,160 into fixing FreeBSD’s Secure Boot and supply-chain gaps",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/freebsd-foundation-secure-boot/",
-   "ozet": "Germany&#8217;s Sovereign Tech Agency will pay €464,160 for nine packages of FreeBSD work. The work targets the gaps that keep the operating system out of large enterprise deployments. The FreeBSD Foundation manages the contract, which covers work from October 2026 through January 2027. If you run F",
-   "grup": "Genel"
-  },
-  {
-   "id": "443d24a5841d",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-   "ozet": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic sy",
-   "grup": "Genel"
-  },
-  {
-   "id": "43a8605d1558",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "UK to ban ransomware payments for public sector, critical infrastructure orgs",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
-   "ozet": "UK hospitals, councils, schools, power stations, transport hubs and other public sector organizations and critical national infrastructure (CNI) providers will be barred from paying ransomware demands, the UK government announced today. The professed goal of this measure is to &#8220;undercut the lu",
-   "grup": "Genel"
-  },
-  {
-   "id": "40bad18be2db",
-   "tarih": "2026-12-03",
-   "kaynak": "SecurityWeek",
-   "baslik": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-   "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
-   "ozet": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek.",
-   "grup": "Genel"
-  },
-  {
-   "id": "3ecd16ee6d1b",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "pCloud Pass breach reached deeper than first disclosed",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/",
-   "ozet": "Encrypted copies of users&#8217; vault data were exposed in last week&#8217;s cyberattack on pCloud Pass, the Swiss-based cloud storage service has confirmed. pCloud disclosed the new details in an email to customers, which follows the company&#8217;s initial disclosure on November 27. At that time ",
-   "grup": "Genel"
   },
   {
    "id": "363403d277e8",
