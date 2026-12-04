@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T08:43:55+00:00",
+ "guncelleme": "2026-12-04T17:54:19+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -54,6 +54,15 @@
  ],
  "haberler": [
   {
+   "id": "f9a9baf3ddfc",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+   "ozet": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis&#8217; backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. &#8220;Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Bac",
+   "grup": "Genel"
+  },
+  {
    "id": "f826bc33c8c8",
    "tarih": "2026-12-04",
    "kaynak": "The Hacker News",
@@ -63,12 +72,57 @@
    "grup": "Genel"
   },
   {
+   "id": "f4fb46d57214",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "DoorDash Confirms Data Breach After Hackers Use AI Tools to Steal User Information",
+   "url": "https://gbhackers.com/doordash-confirms-data-breach-2/",
+   "ozet": "DoorDash has confirmed that attackers used automated AI tools to access user information in a data breach discovered in November 2026. DoorDash notified affected users in the United States, Canada, Australia, and New Zealand. The delivery company has not disclosed the number of people impacted or id",
+   "grup": "Genel"
+  },
+  {
+   "id": "f4782dd22bcc",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Hackers Use Trusted Canon Software to Secretly Run Malware on Windows Computers",
+   "url": "https://gbhackers.com/trusted-canon-software/",
+   "ozet": "A newly documented intrusion chain, which investigators call PhantomScan, abuses a signed Canon scanning utility to load a malicious DLL on Windows x64 systems. The name labels this investigated chain only. It is not an established malware family or an attributed threat actor. The attachment was a p",
+   "grup": "Microsoft"
+  },
+  {
+   "id": "f1026d54089f",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+   "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+   "ozet": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "ee7a72690946",
+   "tarih": "2026-12-04",
+   "kaynak": "The Hacker News",
+   "baslik": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "ozet": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to ",
+   "grup": "Genel"
+  },
+  {
+   "id": "ee11d870be57",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
+   "ozet": "Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing, researchers found previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust com",
+   "grup": "Genel"
+  },
+  {
    "id": "e4c28b463b9e",
    "tarih": "2026-12-04",
    "kaynak": "BleepingComputer",
-   "baslik": "Woolworths discloses data breach affecting 14 million Australians",
+   "baslik": "Woolworths discloses data breach affecting up to 14 million Australians",
    "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "ozet": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+   "ozet": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
    "grup": "Genel"
   },
   {
@@ -81,12 +135,48 @@
    "grup": "Genel"
   },
   {
+   "id": "d59af4fceb2a",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Let’s Encrypt to Introduce Post-Quantum TLS Certificates in February 2027",
+   "url": "https://gbhackers.com/lets-encrypt-post-quantum-tls-certificates/",
+   "ozet": "Let’s Encrypt is accelerating development of post-quantum TLS certificates and aims to make them generally available in early February 2027. Josh Aas said the certificate authority is building the software and infrastructure to issue Merkle Tree Certificates using the ML-DSA digital signature algori",
+   "grup": "Genel"
+  },
+  {
+   "id": "d58007794ae0",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/",
+   "ozet": "Millions of scam ads on Facebook and Instagram have racked up billions of impressions in the EU, and Meta has not done enough to understand or limit the danger they pose to users, the European Commission said on Thursday in preliminary findings under the Digital Services Act (DSA). The DSA is the EU",
+   "grup": "Genel"
+  },
+  {
+   "id": "ccbeed83a0ad",
+   "tarih": "2026-12-04",
+   "kaynak": "SecurityWeek",
+   "baslik": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+   "ozet": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
+  {
    "id": "c7c62d4ce62d",
    "tarih": "2026-12-04",
    "kaynak": "BleepingComputer",
    "baslik": "DoorDash discloses data breach caused by AI-powered cyberattack",
    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
    "ozet": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "b74f09ff421f",
+   "tarih": "2026-12-04",
+   "kaynak": "Cybersecurity Dive",
+   "baslik": "DoorDash uncovered cyberattack in November that employed automated AI tools",
+   "url": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
+   "ozet": "The food delivery platform said passwords and payment card data remains secure, but additional measures are being taken to harden company systems.",
    "grup": "Genel"
   },
   {
@@ -99,12 +189,57 @@
    "grup": "Genel"
   },
   {
+   "id": "b15295eb6df2",
+   "tarih": "2026-12-04",
+   "kaynak": "Schneier on Security",
+   "baslik": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+   "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+   "ozet": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: &#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals w",
+   "grup": "Genel"
+  },
+  {
+   "id": "b077b12cfeb6",
+   "tarih": "2026-12-04",
+   "kaynak": "Hackread",
+   "baslik": "Top 8 GEO Agencies for Sports & Fitness Brands Winning in AI Search",
+   "url": "https://hackread.com/top-geo-agencies-sports-fitness-brands-ai-search/",
+   "ozet": "Compare 8 GEO agencies for sports and fitness brands looking to improve AI search visibility through technical SEO, content, digital PR and ecommerce.",
+   "grup": "Genel"
+  },
+  {
    "id": "ab14d9714c71",
    "tarih": "2026-12-04",
    "kaynak": "Help Net Security",
    "baslik": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
    "url": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
    "ozet": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Lin",
+   "grup": "Genel"
+  },
+  {
+   "id": "a7e68421a453",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Multiple Synology NAS Vulnerabilities Let Hackers Steal Sensitive Files and Disrupt Services",
+   "url": "https://gbhackers.com/multiple-synology-nas-vulnerabilities/",
+   "ozet": "Synology has released patches for eight vulnerabilities in the Central Management System package for DiskStation Manager. These vulnerabilities could expose sensitive files, allow unauthorized file modifications, or disrupt services on affected network-attached storage devices. One flaw does not req",
+   "grup": "Genel"
+  },
+  {
+   "id": "a7370d096dcb",
+   "tarih": "2026-12-04",
+   "kaynak": "Hackread",
+   "baslik": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
+   "url": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
+   "ozet": "Woolworths confirms breach of a database holding about 14 million Australian customer and member records. The number affected is still being assessed.",
+   "grup": "Genel"
+  },
+  {
+   "id": "a2bf04cb1348",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "OpenEMR healthcare software bugs exploited for credential theft",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "ozet": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
    "grup": "Genel"
   },
   {
@@ -117,12 +252,30 @@
    "grup": "Genel"
   },
   {
+   "id": "9caa0712ab50",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Hackers Hijack IT Management Servers Used to Control Customers’ Computers",
+   "url": "https://gbhackers.com/it-management-servers-hijacked/",
+   "ozet": "Threat actors are exploiting a public proof-of-concept for N-able N-central. The flaw, tracked as CVE-2026-90436, gives them root on servers that manage every customer endpoint behind a managed service provider. Researchers at huntback say attacks hit their decoys on most days from 12 November to 2 ",
+   "grup": "Genel"
+  },
+  {
    "id": "9c0c2d343bf6",
    "tarih": "2026-12-04",
    "kaynak": "GBHackers",
    "baslik": "Best Antivirus Software for the Healthcare Sector: Top 10 (2027)",
    "url": "https://gbhackers.com/best-antivirus-software-healthcare/",
    "ozet": "The verdict up front: healthcare antivirus has a harder job than almost any other sector. It must protect electronic protected health information (ePHI) under HIPAA, shield legacy clinical systems that cannot be patched, coexist with thousands of connected medical devices, and above all never disrup",
+   "grup": "Genel"
+  },
+  {
+   "id": "987863d21c3f",
+   "tarih": "2026-12-04",
+   "kaynak": "SOC Prime",
+   "baslik": "SOC Prime Backs U.S. Call to Accelerate Post-Quantum Cryptography Migration",
+   "url": "https://socprime.com/blog/soc-prime-backs-u-s-call-to-accelerate-post-quantum-cryptography-migration/",
+   "ozet": "On December 2, 2026, the Office of the National Cyber Director (ONCD), the National Security Agency (NSA), and the Cybersecurity and Infrastructure Security Agency (CISA) issued a joint statement on recent advances in cryptographic and cybersecurity capabilities. According to the agencies, frontier ",
    "grup": "Genel"
   },
   {
@@ -135,12 +288,93 @@
    "grup": "Genel"
   },
   {
+   "id": "8f3addc98139",
+   "tarih": "2026-12-04",
+   "kaynak": "SOC Prime",
+   "baslik": "CVE-2026-124827: Django4Shell Flaw Enables Remote Code Execution",
+   "url": "https://socprime.com/blog/cve-2026-124827-django4shell-flaw-enables-remote-code-execution/",
+   "ozet": "Django maintainers have released security updates addressing CVE-2026-124827, a high-severity vulnerability in GeoDjango that can allow an attacker to write arbitrary files to the server and potentially achieve remote code execution. Dubbed Django4Shell by security researcher Mohammed Fathy, the fla",
+   "grup": "Genel"
+  },
+  {
    "id": "853187f21bfe",
    "tarih": "2026-12-04",
    "kaynak": "Help Net Security",
    "baslik": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
    "url": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
    "ozet": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. He says hospitals must put availability and integrity first, because downtime or altered records can",
+   "grup": "Genel"
+  },
+  {
+   "id": "82a2c6db012c",
+   "tarih": "2026-12-04",
+   "kaynak": "SecurityWeek",
+   "baslik": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "ozet": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
+  {
+   "id": "7c0dc986abc4",
+   "tarih": "2026-12-04",
+   "kaynak": "Dark Reading",
+   "baslik": "Who's Responsible for the AI Agents Running in Your Network?",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+   "ozet": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+   "grup": "Genel"
+  },
+  {
+   "id": "7af80f27f51e",
+   "tarih": "2026-12-04",
+   "kaynak": "SecurityWeek",
+   "baslik": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+   "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+   "ozet": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
+  {
+   "id": "799868ea5c6c",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Lunex Stealer Uses Fake Google Translate Extension to Steal Passwords and Control PCs",
+   "url": "https://gbhackers.com/fake-google-translate/",
+   "ozet": "A new Lunex Stealer delivery chain drops the MSI installer and starts with a 22 MB JScript file. It ends with a rogue &#8220;Google Translate&#8221; browser extension that gives operators remote control of the PC. ThreatDown says it has mainly seen the campaign hit European hospitality organizations",
+   "grup": "Genel"
+  },
+  {
+   "id": "7979f77347a8",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "OpenMage Magento Zero-Day Vulnerability Actively Exploited to Deploy Web Shells on Online Stores",
+   "url": "https://gbhackers.com/openmage-magento-zero-day-vulnerability/",
+   "ozet": "OpenMage maintainers have patched a zero-day vulnerability in the platform’s legacy product media API after attackers used it to install a web shell on an online store running OpenMage LTS 20.19.1. The flaw affects the community-maintained fork of Magento 1, not the Magento 2 products covered by the",
+   "grup": "Genel"
+  },
+  {
+   "id": "7609e1ac9654",
+   "tarih": "2026-12-04",
+   "kaynak": "The Hacker News",
+   "baslik": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "ozet": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technic",
+   "grup": "Genel"
+  },
+  {
+   "id": "709f2b565f5c",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Woolworths Data Breach Exposes Database Containing 14 Million Customer Records",
+   "url": "https://gbhackers.com/woolworths-data-breach/",
+   "ozet": "Woolworths announced on Friday that cybercriminals gained unauthorized access to a database containing personal information of approximately 14 million Australian customers and members. As a precaution, the supermarket operator restricted access to its Everyday Rewards app and website after discover",
+   "grup": "Genel"
+  },
+  {
+   "id": "6f73840d4b32",
+   "tarih": "2026-12-04",
+   "kaynak": "Cybersecurity Dive",
+   "baslik": "Iran-linked hackers renew targeting of water, energy utilities",
+   "url": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/",
+   "ozet": "A prolific threat actor has expanded its capabilities and now poses a larger threat, researchers said.",
    "grup": "Genel"
   },
   {
@@ -151,6 +385,24 @@
    "url": "https://gbhackers.com/microsoft-365-copilot-vulnerabilities/",
    "ozet": "Researchers disclosed three vulnerabilities in Microsoft 365 Copilot that allowed researchers to extract confidential organizational data without the user opening a malicious email or clicking a link. The findings, collectively dubbed ReLeak, show how an ordinary Copilot request could trigger unauth",
    "grup": "Microsoft"
+  },
+  {
+   "id": "6e430d660a7a",
+   "tarih": "2026-12-04",
+   "kaynak": "SecurityWeek",
+   "baslik": "UK Advances Targeted Ransomware Payment Ban",
+   "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+   "ozet": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
+  {
+   "id": "6b07480ef2f1",
+   "tarih": "2026-12-04",
+   "kaynak": "The Hacker News",
+   "baslik": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "ozet": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the r",
+   "grup": "Genel"
   },
   {
    "id": "630ed2d8efc6",
@@ -189,12 +441,102 @@
    "grup": "Genel"
   },
   {
+   "id": "4edf83fff5e5",
+   "tarih": "2026-12-04",
+   "kaynak": "SecurityWeek",
+   "baslik": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "ozet": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWe",
+   "grup": "Genel"
+  },
+  {
+   "id": "4e086d369e40",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "Method Security raises $140 million to deploy AI cyber defense in restricted environments",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/",
+   "ozet": "Method has announced a $140 million Series B financing led by Thrive Capital and Elad Gil, with participation from existing investors Andreessen Horowitz and General Catalyst, and Pax Ventures, as well as new investors 137 Ventures, Glynn Capital, Positive Sum, and Cognition Ventures. The funding wi",
+   "grup": "Genel"
+  },
+  {
+   "id": "4b3aec135898",
+   "tarih": "2026-12-04",
+   "kaynak": "Dark Reading",
+   "baslik": "November's Outages Are a Resilience Wake-up Call",
+   "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+   "ozet": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+   "grup": "Genel"
+  },
+  {
+   "id": "3d04164c61d0",
+   "tarih": "2026-12-04",
+   "kaynak": "SecurityWeek",
+   "baslik": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+   "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+   "ozet": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
+  {
+   "id": "3aae7f73c268",
+   "tarih": "2026-12-04",
+   "kaynak": "SecurityWeek",
+   "baslik": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+   "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+   "ozet": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek.",
+   "grup": "F5"
+  },
+  {
    "id": "364b978cc5a3",
    "tarih": "2026-12-04",
    "kaynak": "Help Net Security",
    "baslik": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
    "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
    "ozet": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The Patch Apocalypse is here Last month we saw 1,093 CVEs reported, b",
+   "grup": "Genel"
+  },
+  {
+   "id": "2e80ec5e5782",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "DoorDash breached by attackers using AI, user data accessed",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+   "ozet": "Attackers using automated AI tools broke into DoorDash systems and accessed users&#8217; information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which ",
+   "grup": "Genel"
+  },
+  {
+   "id": "2ce1bfce29ed",
+   "tarih": "2026-12-04",
+   "kaynak": "The Hacker News",
+   "baslik": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "ozet": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will se",
+   "grup": "Genel"
+  },
+  {
+   "id": "2bfe74fb19d5",
+   "tarih": "2026-12-04",
+   "kaynak": "The Hacker News",
+   "baslik": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "ozet": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened.",
+   "grup": "Genel"
+  },
+  {
+   "id": "254471629b87",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
+   "ozet": "A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the &#8220;MH-&#8221; prefix follow",
+   "grup": "Microsoft"
+  },
+  {
+   "id": "23bfdd1f01f9",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "ozet": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
    "grup": "Genel"
   },
   {
@@ -207,6 +549,33 @@
    "grup": "Genel"
   },
   {
+   "id": "1dcccd803d21",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Google Chrome to Display Full-Page Security Warnings for Websites Using Older HTTPS Certificates",
+   "url": "https://gbhackers.com/google-chrome-to-display-warnings-older-https-certificates/",
+   "ozet": "Google Chrome intends to stop trusting website certificates that link to a certification authority using an ECDSA P-256 key on March 15, 2027. The Chrome Security Team announced this change on December 3 and reported that it had reached out to the authorities using the affected keys. Once this polic",
+   "grup": "Genel"
+  },
+  {
+   "id": "1d8e19e4666e",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "ozet": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "12571e16d87e",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "Chrome’s March 2027 certificate change puts some website operators on a deadline",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+   "ozet": "Google says Chrome intends to stop trusting certificate authority (CA) keys that use ECDSA P-256, also known as secp256r1, starting March 15, 2027. Under the plan, visitors to sites whose TLS certificates chain to an affected CA will see a full-page security warning. Website operators will need to i",
+   "grup": "Genel"
+  },
+  {
    "id": "0d4472641e74",
    "tarih": "2026-12-04",
    "kaynak": "GBHackers",
@@ -214,6 +583,33 @@
    "url": "https://gbhackers.com/21-year-old-linux-kernel-flaw/",
    "ozet": "A vulnerability in the Linux kernel’s Netfilter subsystem can let remote attackers bypass stateful firewall rules and send traffic to services that administrators intended to keep restricted. The flaw, tracked as CVE-2026-139281, affects how Linux reassembles IPv6 fragments and classifies the result",
    "grup": "Linux Kernel"
+  },
+  {
+   "id": "05b2285dfdce",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "Hackers now exploiting critical Veeam flaws patched in August",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "ozet": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "056008ce5c18",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "CJDoor Malware Could Let Hackers Take Control of Linux Devices While Hiding Network Traffic",
+   "url": "https://gbhackers.com/cjdoor-malware-attack/",
+   "ozet": "CJDoor, a Linux backdoor that abuses the open-source cjdns mesh networking suite. It gives attackers encrypted, inbound-only control of compromised devices, so infected hosts never beacon to a fixed command server. In July 2026, Cisco Talos documented UAT-7810, an actor that builds Operational Relay",
+   "grup": "Genel"
+  },
+  {
+   "id": "04161675e605",
+   "tarih": "2026-12-04",
+   "kaynak": "Dark Reading",
+   "baslik": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+   "ozet": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+   "grup": "Genel"
   },
   {
    "id": "00eb51171ea8",
@@ -243,102 +639,21 @@
    "grup": "Microsoft"
   },
   {
+   "id": "fd6efd20b3ef",
+   "tarih": "2026-12-03",
+   "kaynak": "Dark Reading",
+   "baslik": "AWS Announces New Continuum Capabilities to Boost AI Security",
+   "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+   "ozet": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+   "grup": "Genel"
+  },
+  {
    "id": "fb97b99f1785",
    "tarih": "2026-12-03",
    "kaynak": "SecurityWeek",
    "baslik": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
    "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
    "ozet": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek.",
-   "grup": "Genel"
-  },
-  {
-   "id": "fb69ee5f6f0b",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "Multiple Axios Vulnerabilities Could Let Hackers Steal Credentials and Crash Node.js Applications",
-   "url": "https://gbhackers.com/multiple-axios-vulnerabilities/",
-   "ozet": "Axios maintainers have fixed four high-severity vulnerabilities in the JavaScript HTTP client. One of these vulnerabilities could expose bearer tokens or session cookies if a trusted server redirects a request. The other three vulnerabilities can disrupt a Node.js application for different reasons. ",
-   "grup": "Genel"
-  },
-  {
-   "id": "f998a7d78b60",
-   "tarih": "2026-12-03",
-   "kaynak": "SecurityWeek",
-   "baslik": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-   "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-   "ozet": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek.",
-   "grup": "Genel"
-  },
-  {
-   "id": "f4fccf13d75f",
-   "tarih": "2026-12-03",
-   "kaynak": "Dark Reading",
-   "baslik": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-   "ozet": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
-   "grup": "Genel"
-  },
-  {
-   "id": "f4227e3f6783",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "Akeyless traces exposed credentials to the systems they put at risk",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
-   "ozet": "Akeyless has announced the general availability of Akeyless Identity &#038; Secrets Intelligence. Enterprises can now uncover unmanaged identities, exposed credentials, and risky access across their environments. Contextual intelligence reveals how these exposures threaten critical systems and data,",
-   "grup": "Genel"
-  },
-  {
-   "id": "f387f49d2aba",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "vBulletin2Shell Exploit Lets Hackers Gain Remote Code Execution Without Login",
-   "url": "https://gbhackers.com/vbulletin2shell-exploit/",
-   "ozet": "A critical security vulnerability dubbed vBulletin2Shell has been disclosed in vBulletin forum software, allowing unauthenticated attackers to execute arbitrary PHP functions and operating system commands on vulnerable servers through a single HTTP request. Tracked as CVE-2026-137330, the vulnerabil",
-   "grup": "Genel"
-  },
-  {
-   "id": "f2aa06b1a3e6",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "GitHub scans the code your pull request never touched",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/",
-   "ozet": "GitHub outlined how developers can check code for vulnerabilities as they write it, review pull requests before merging, and scan existing code. The company said it detected more than 200 million vulnerabilities from January through October 2026, citing internal data. In an ArmorCode survey of 200 s",
-   "grup": "Genel"
-  },
-  {
-   "id": "efe25986c1c6",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
-   "ozet": "JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the secrets passed to them, and tamper with ",
-   "grup": "Genel"
-  },
-  {
-   "id": "ef77bd9e0205",
-   "tarih": "2026-12-03",
-   "kaynak": "Dark Reading",
-   "baslik": "Game Consoles, Smartwatches Lurk on Critical Networks",
-   "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-   "ozet": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
-   "grup": "Genel"
-  },
-  {
-   "id": "eb38cfb79966",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "OpenSSH Urges Users to Adopt Post-Quantum Cryptography to Prevent Future Decryption Attacks",
-   "url": "https://gbhackers.com/openssh-warns-hackers-could-harvest-encrypted-ssh-traffic/",
-   "ozet": "OpenSSH warns that attackers could record encrypted Secure Shell traffic today and decrypt it later if quantum computers become powerful enough to break the classical key exchange that protected it. OpenSSH 10.1 introduced a client warning that appears by default when a connection negotiates a key e",
-   "grup": "Genel"
-  },
-  {
-   "id": "e3a15fa83a76",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "ozet": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is si",
    "grup": "Genel"
   },
   {
@@ -349,15 +664,6 @@
    "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
    "ozet": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek.",
    "grup": "Microsoft"
-  },
-  {
-   "id": "e1d559ef09a5",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-   "ozet": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and poin",
-   "grup": "Genel"
   },
   {
    "id": "dedb893b474e",
@@ -378,60 +684,6 @@
    "grup": "Microsoft"
   },
   {
-   "id": "de1f05eaf914",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "NSA Urges Immediate Shift to Post-Quantum Cryptography as Hackers Harvest Encrypted Data",
-   "url": "https://gbhackers.com/nsa-urges-immediate-shift-to-post-quantum-cryptography/",
-   "ozet": "The National Security Agency (NSA) is urging owners, operators, and vendors of U.S. National Security Systems to speed up their transition to post-quantum cryptography. In guidance published on December 2, the agency warned that any delays could put sensitive information at risk and leave mission-cr",
-   "grup": "Genel"
-  },
-  {
-   "id": "dc9a7ff8798e",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "Hackers Plant Multiple Backdoors in Government Networks to Steal Files and Credentials",
-   "url": "https://gbhackers.com/government-networks-under-attacks/",
-   "ozet": "A Chinese-speaking threat cluster is chaining several modular backdoors (EAGERBEE, ShadowRelay and a rebuilt PhantomNet) to hold long-term access to networks in Russia and Belarus. Telemetry from dozens of infected hosts exposed a previously undocumented EAGERBEE plugin, named HiveMind. It has been ",
-   "grup": "Genel"
-  },
-  {
-   "id": "d464b8d10a57",
-   "tarih": "2026-12-03",
-   "kaynak": "Hackread",
-   "baslik": "How Poor Account Isolation can Put Reseller Hosting Customers at Risk",
-   "url": "https://hackread.com/poor-account-isolation-reseller-hosting-customers-risk/",
-   "ozet": "See how poor account isolation puts Reseller Hosting customers at risk and how separate cPanel accounts help protect client sites from shared threats.",
-   "grup": "Genel"
-  },
-  {
-   "id": "d2b526013312",
-   "tarih": "2026-12-03",
-   "kaynak": "SecurityWeek",
-   "baslik": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-   "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-   "ozet": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches &#8216;Django4Shell&#8217; Flaw Leading to RCE appeared first on SecurityWeek.",
-   "grup": "Genel"
-  },
-  {
-   "id": "ce0fb0aa1abd",
-   "tarih": "2026-12-03",
-   "kaynak": "Hackread",
-   "baslik": "Internet Society Foundation Awards $3.85 Million to Strengthen Cybersecurity Worldwide",
-   "url": "https://hackread.com/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/",
-   "ozet": "Washington DC, United States, 3rd December 2026, CyberNewswire",
-   "grup": "Genel"
-  },
-  {
-   "id": "ce0c4fb6008b",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "Patches Take Weeks, Here's What to Do Until Then",
-   "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "ozet": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach ",
-   "grup": "Genel"
-  },
-  {
    "id": "c37e5dac201a",
    "tarih": "2026-12-03",
    "kaynak": "GBHackers",
@@ -439,24 +691,6 @@
    "url": "https://gbhackers.com/fake-captcha-checks/",
    "ozet": "An active ClickFix campaign that hides its delivery scripts on public blockchains. It targets Windows and macOS users through compromised legitimate websites, including the small-business site 4cprocessing[.]com. Each time a page loads, it queries a smart contract on the BNB Smart Chain testnet thro",
    "grup": "Microsoft"
-  },
-  {
-   "id": "c304995626e0",
-   "tarih": "2026-12-03",
-   "kaynak": "Dark Reading",
-   "baslik": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-   "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-   "ozet": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-   "grup": "Genel"
-  },
-  {
-   "id": "c062fba5e88a",
-   "tarih": "2026-12-03",
-   "kaynak": "Hackread",
-   "baslik": "Firmware Security Selection Guide: 7 Best Platforms for Enterprise Servers",
-   "url": "https://hackread.com/firmware-security-selection-guide-platforms-enterprise-servers/",
-   "ozet": "Compare seven firmware security platforms for enterprise servers by hardware coverage, verification method, monitoring, deployment and audit evidence.&#8230;",
-   "grup": "Genel"
   },
   {
    "id": "bfc8b50758ad",
@@ -468,69 +702,6 @@
    "grup": "Linux Kernel"
   },
   {
-   "id": "bf06e01db760",
-   "tarih": "2026-12-03",
-   "kaynak": "Hackread",
-   "baslik": "Man Indicted in Israel After Claude Flags Alleged Threats to Kill His Wife",
-   "url": "https://hackread.com/man-indicted-israel-claude-flags-threats-kill-wife/",
-   "ozet": "An Israeli man was indicted after Claude flagged alleged threats to kill his wife. Police say he asked the AI chatbot to delete the whole conversation.",
-   "grup": "Genel"
-  },
-  {
-   "id": "bc8757e404d2",
-   "tarih": "2026-12-03",
-   "kaynak": "SecurityWeek",
-   "baslik": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-   "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-   "ozet": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek.",
-   "grup": "Genel"
-  },
-  {
-   "id": "b6b9a3276aa8",
-   "tarih": "2026-12-03",
-   "kaynak": "Dark Reading",
-   "baslik": "What We Missed: 1Password Breached Via GitHub Account",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-   "ozet": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-   "grup": "Genel"
-  },
-  {
-   "id": "b67296f0dd90",
-   "tarih": "2026-12-03",
-   "kaynak": "SecurityWeek",
-   "baslik": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-   "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-   "ozet": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security&#8217;s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek.",
-   "grup": "Genel"
-  },
-  {
-   "id": "b664155e0dd9",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "Upgrading to Wireshark 5.0.0? Check these changes before they break your setup",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/",
-   "ozet": "Wireshark 5.0.0, the first release of the 5.0 branch, can tag each captured packet with the process on the capturing host that sent or received it. The Wireshark developers turned the feature on by default in the GUI, which records process IDs and names unless you switch it off. That changes what a ",
-   "grup": "Genel"
-  },
-  {
-   "id": "b6017979f277",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "Best Antivirus Software for Startups: Top 10 Ranked & Compared (2027)",
-   "url": "https://gbhackers.com/best-antivirus-software-for-startups/",
-   "ozet": "The verdict up front: a startup needs antivirus that deploys in minutes, protects itself without a security team, scales as you hire, and produces the evidence auditors want for SOC 2 or ISO 27001 all without burning runway. The best startup antivirus is not the one with the longest feature list; it",
-   "grup": "Genel"
-  },
-  {
-   "id": "b504084c2aeb",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "ozet": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attem",
-   "grup": "Genel"
-  },
-  {
    "id": "b3db655650e5",
    "tarih": "2026-12-03",
    "kaynak": "GBHackers",
@@ -538,15 +709,6 @@
    "url": "https://gbhackers.com/critical-watchguard-endpoint-security-flaw/",
    "ozet": "WatchGuard has addressed several critical security vulnerabilities in its Endpoint Security product for Windows. These vulnerabilities could allow remote attackers to execute malicious code on corporate PCs without requiring a login. The most significant issues are found in the POP3 traffic parser, ",
    "grup": "Microsoft"
-  },
-  {
-   "id": "af05e056071f",
-   "tarih": "2026-12-03",
-   "kaynak": "Schneier on Security",
-   "baslik": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
-   "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
-   "ozet": "We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a Technical Capability Notice (TCN). These are secret orders issued under Section 2",
-   "grup": "Genel"
   },
   {
    "id": "aee3105fdb0a",
@@ -558,15 +720,6 @@
    "grup": "Microsoft"
   },
   {
-   "id": "aab19e1f864b",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "Hackers Use Autonomous AI to Target Perplexity and Steal Access to Advanced AI Models",
-   "url": "https://gbhackers.com/perplexity-under-attack/",
-   "ozet": "An attacker ran an autonomous, LLM-driven agent against Perplexity&#8217;s infrastructure in late October and early November 2026. The goal was to harvest cloud and AI-service credentials that would unlock frontier models on Amazon Bedrock. Perplexity says every probe failed, and the attacker reache",
-   "grup": "Genel"
-  },
-  {
    "id": "a7ec20907898",
    "tarih": "2026-12-03",
    "kaynak": "GBHackers",
@@ -574,132 +727,6 @@
    "url": "https://gbhackers.com/microsoft-google-openai-and-anthropic-quantum-safe-encryption/",
    "ozet": "Microsoft, Google, OpenAI, and Anthropic joined Amazon, Apple, Cloudflare, and Oracle on December 2 in urging organizations to accelerate the switch to post-quantum cryptography. In a joint industry statement, the eight companies backed algorithms standardized by the National Institute of Standards ",
    "grup": "Microsoft"
-  },
-  {
-   "id": "a6e8cbd7c6ce",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-   "ozet": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, a",
-   "grup": "Genel"
-  },
-  {
-   "id": "a292630c40b1",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "Fake GTA VI Launchers Secretly Steal Passwords and Report Antivirus Blocks to Hackers",
-   "url": "https://gbhackers.com/fake-gta-vi-launchers/",
-   "ozet": "A months-long malware operation called MoggyDay Hub. It began with a malicious GTA VI streaming client. It grew into a network of fake game launchers, trainers, Minecraft clients, and Windows utilities. These applications deliver credential-stealing malware. They also report antivirus blocking outco",
-   "grup": "Genel"
-  },
-  {
-   "id": "a23a00eb1d94",
-   "tarih": "2026-12-03",
-   "kaynak": "Hackread",
-   "baslik": "Email Effort vs. Payback For New Online Stores",
-   "url": "https://hackread.com/email-effort-vs-payback-online-stores/",
-   "ozet": "Set up email marketing for your new online store, from abandoned cart reminders and welcome emails to post-purchase follow-ups and subscriber signups.",
-   "grup": "Genel"
-  },
-  {
-   "id": "9f890f579048",
-   "tarih": "2026-12-03",
-   "kaynak": "BleepingComputer",
-   "baslik": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "ozet": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-   "grup": "Genel"
-  },
-  {
-   "id": "9c6ad30951f8",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "A CISO walks through executive incident response hour by hour",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/executive-incident-response-video/",
-   "ozet": "In this Help Net Security video, Mario DiNatale, CISO at Odyssey Group, walks through a simulated cyberattack hour by hour from the CISO&#8217;s seat. The story starts days before the attack, when rising tensions between two countries lead the company to put its trans-attack plan into action: limiti",
-   "grup": "Genel"
-  },
-  {
-   "id": "9b96157153da",
-   "tarih": "2026-12-03",
-   "kaynak": "SecurityWeek",
-   "baslik": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-   "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-   "ozet": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek.",
-   "grup": "Genel"
-  },
-  {
-   "id": "958f70a8eb98",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-   "ozet": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the in",
-   "grup": "Genel"
-  },
-  {
-   "id": "91e9a15e3c67",
-   "tarih": "2026-12-03",
-   "kaynak": "Cybersecurity Dive",
-   "baslik": "UK to enact ransomware payments ban for public sector and critical infrastructure",
-   "url": "https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/",
-   "ozet": "The government will also require mandatory reporting of attacks for large and medium-sized businesses.",
-   "grup": "Genel"
-  },
-  {
-   "id": "91ce0a264489",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-   "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-   "ozet": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives ",
-   "grup": "Genel"
-  },
-  {
-   "id": "8ec3d30069e3",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-   "ozet": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding mal",
-   "grup": "Genel"
-  },
-  {
-   "id": "8d874a183ff4",
-   "tarih": "2026-12-03",
-   "kaynak": "BleepingComputer",
-   "baslik": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "ozet": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-   "grup": "Genel"
-  },
-  {
-   "id": "85d4829df298",
-   "tarih": "2026-12-03",
-   "kaynak": "Cybersecurity Dive",
-   "baslik": "Cybersecurity experts urge calm as government encryption warnings spark confusion",
-   "url": "https://www.cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273/",
-   "ozet": "There is no evidence that AI has cracked modern encryption, experts said, but businesses should move quickly to adopt new algorithms all the same.",
-   "grup": "Genel"
-  },
-  {
-   "id": "84b0eef1cc02",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "DevAI’s Blast Radius shows what a patch could disrupt before it ships",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius/",
-   "ozet": "DevAI has announced Blast Radius, which shows IT teams which business applications and hardware a patch or migration will affect before they run it. Recent major outages have exposed the complexity of seemingly simple upgrades or migrations. Blast Radius traces dependencies from applications through",
-   "grup": "Genel"
-  },
-  {
-   "id": "789d9ae9e60b",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "Critical Telnetd Vulnerability Allows Hackers to Execute Remote Code With Root Privileges",
-   "url": "https://gbhackers.com/critical-telnetd-vulnerability-2/",
-   "ozet": "A significant pre-authentication vulnerability in the netkit telnetd implementation allows remote, unauthenticated attackers to inject arbitrary environment variables, potentially leading to root-level code execution on affected Linux systems. This issue, tracked as CVE-2026-141380, impacts the teln",
-   "grup": "Genel"
   },
   {
    "id": "68f1347e8648",
