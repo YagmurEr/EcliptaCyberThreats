@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T17:54:19+00:00",
+ "guncelleme": "2026-12-05T02:53:18+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -53,6 +53,15 @@
   }
  ],
  "haberler": [
+  {
+   "id": "1b612fe5f95c",
+   "tarih": "2026-12-05",
+   "kaynak": "Hackread",
+   "baslik": "Bronx Man Arrested in $6 Million Fake Coinbase Support Scam",
+   "url": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
+   "ozet": "U.S. prosecutors charged a Bronx man in a fake Coinbase support scam that allegedly stole more than $6 million in crypto from over 50 Coinbase users.",
+   "grup": "Genel"
+  },
   {
    "id": "f9a9baf3ddfc",
    "tarih": "2026-12-04",
@@ -150,6 +159,15 @@
    "baslik": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
    "url": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/",
    "ozet": "Millions of scam ads on Facebook and Instagram have racked up billions of impressions in the EU, and Meta has not done enough to understand or limit the danger they pose to users, the European Commission said on Thursday in preliminary findings under the Digital Services Act (DSA). The DSA is the EU",
+   "grup": "Genel"
+  },
+  {
+   "id": "d341a5302e6e",
+   "tarih": "2026-12-04",
+   "kaynak": "Schneier on Security",
+   "baslik": "Friday Squid Blogging: Giant Squid in Newfoundland",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+   "ozet": "The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
    "grup": "Genel"
   },
   {
@@ -315,6 +333,15 @@
    "grup": "Genel"
   },
   {
+   "id": "7d247f4a25f9",
+   "tarih": "2026-12-04",
+   "kaynak": "Dark Reading",
+   "baslik": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "ozet": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+   "grup": "Genel"
+  },
+  {
    "id": "7c0dc986abc4",
    "tarih": "2026-12-04",
    "kaynak": "Dark Reading",
@@ -348,6 +375,15 @@
    "baslik": "OpenMage Magento Zero-Day Vulnerability Actively Exploited to Deploy Web Shells on Online Stores",
    "url": "https://gbhackers.com/openmage-magento-zero-day-vulnerability/",
    "ozet": "OpenMage maintainers have patched a zero-day vulnerability in the platform’s legacy product media API after attackers used it to install a web shell on an online store running OpenMage LTS 20.19.1. The flaw affects the community-maintained fork of Magento 1, not the Magento 2 products covered by the",
+   "grup": "Genel"
+  },
+  {
+   "id": "7697a23da5fa",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "ozet": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
    "grup": "Genel"
   },
   {
@@ -441,6 +477,24 @@
    "grup": "Genel"
   },
   {
+   "id": "53cd409a3d55",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "ozet": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "524e2ebfc037",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "G.SKILL website hacked to distribute malware in software downloads",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "ozet": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+   "grup": "Genel"
+  },
+  {
    "id": "4edf83fff5e5",
    "tarih": "2026-12-04",
    "kaynak": "SecurityWeek",
@@ -492,6 +546,15 @@
    "baslik": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
    "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
    "ozet": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The Patch Apocalypse is here Last month we saw 1,093 CVEs reported, b",
+   "grup": "Genel"
+  },
+  {
+   "id": "307f1a9df9aa",
+   "tarih": "2026-12-04",
+   "kaynak": "Hackread",
+   "baslik": "How to Deploy a Healthcare Fax API Without Exposing Legacy Lines",
+   "url": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/",
+   "ozet": "Learn how to deploy a healthcare fax API without exposing legacy fax lines, from securing EHR connections and callbacks to planning a gradual cutover.",
    "grup": "Genel"
   },
   {
@@ -585,51 +648,6 @@
    "grup": "Linux Kernel"
   },
   {
-   "id": "05b2285dfdce",
-   "tarih": "2026-12-04",
-   "kaynak": "BleepingComputer",
-   "baslik": "Hackers now exploiting critical Veeam flaws patched in August",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "ozet": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-   "grup": "Genel"
-  },
-  {
-   "id": "056008ce5c18",
-   "tarih": "2026-12-04",
-   "kaynak": "GBHackers",
-   "baslik": "CJDoor Malware Could Let Hackers Take Control of Linux Devices While Hiding Network Traffic",
-   "url": "https://gbhackers.com/cjdoor-malware-attack/",
-   "ozet": "CJDoor, a Linux backdoor that abuses the open-source cjdns mesh networking suite. It gives attackers encrypted, inbound-only control of compromised devices, so infected hosts never beacon to a fixed command server. In July 2026, Cisco Talos documented UAT-7810, an actor that builds Operational Relay",
-   "grup": "Genel"
-  },
-  {
-   "id": "04161675e605",
-   "tarih": "2026-12-04",
-   "kaynak": "Dark Reading",
-   "baslik": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-   "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-   "ozet": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
-   "grup": "Genel"
-  },
-  {
-   "id": "00eb51171ea8",
-   "tarih": "2026-12-04",
-   "kaynak": "The Hacker News",
-   "baslik": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "ozet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing ",
-   "grup": "Genel"
-  },
-  {
-   "id": "ff4cda95911e",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "Researchers Link China-Linked LapDogs Cyberattack Network to Suspected State Contractor",
-   "url": "https://gbhackers.com/lapdogs-cyberattack-network/",
-   "ozet": "A new academic case study ties the LapDogs Operational Relay Box (ORB) network to a probable private contractor serving China&#8217;s Ministry of State Security. The researchers also uncovered fresh relay infrastructure that appeared after earlier disclosures. Adam Dorian Wong and Cody Welu of Dakot",
-   "grup": "Genel"
-  },
-  {
    "id": "fdaa0ddc49ba",
    "tarih": "2026-12-03",
    "kaynak": "GBHackers",
@@ -637,24 +655,6 @@
    "url": "https://gbhackers.com/microsoft-ad-rms-attack/",
    "ozet": "Security researchers have revealed a new attack technique that targets Microsoft Active Directory Rights Management Services (AD RMS). This method allows attackers to access encrypted documents across trusted domains by exploiting compromised cryptographic keys and forging user identities. The attac",
    "grup": "Microsoft"
-  },
-  {
-   "id": "fd6efd20b3ef",
-   "tarih": "2026-12-03",
-   "kaynak": "Dark Reading",
-   "baslik": "AWS Announces New Continuum Capabilities to Boost AI Security",
-   "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-   "ozet": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-   "grup": "Genel"
-  },
-  {
-   "id": "fb97b99f1785",
-   "tarih": "2026-12-03",
-   "kaynak": "SecurityWeek",
-   "baslik": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-   "ozet": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek.",
-   "grup": "Genel"
   },
   {
    "id": "e1fee86de07a",
@@ -3472,24 +3472,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/stolen-updraftcentral-keys-used-to-backdoor-wordpress-sites/",
    "ozet": "A threat actor breached TeamUpdraft's website, a developer of popular WordPress backup and security plugins, potentially compromising UpdraftCentral connection keys that can send commands to connected websites. [...]",
    "grup": "WordPress"
-  },
-  {
-   "id": "4f28949e9098",
-   "tarih": "2026-10-20",
-   "kaynak": "BleepingComputer",
-   "baslik": "Windows Server 2025 gets support for quick machine recovery",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/windows-server-2025-gets-support-for-quick-machine-recovery/",
-   "ozet": "Microsoft announced that IT administrators can now use quick machine recovery on Windows Server 2025 after installing the October 2026 security update. [...]",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "382400392fa0",
-   "tarih": "2026-10-20",
-   "kaynak": "SecurityWeek",
-   "baslik": "Microsoft Targets Rogue AI Agents With Dynamic Permissions, Risk Scoring",
-   "url": "https://www.securityweek.com/microsoft-targets-rogue-ai-agents-with-dynamic-permissions-risk-scoring/",
-   "ozet": "Microsoft says companies should treat AI agents as insiders, and is adding controls that grant access per task and tighten it as an agent’s risk rises. The post Microsoft Targets Rogue AI Agents With Dynamic Permissions, Risk Scoring appeared first on SecurityWeek.",
-   "grup": "Microsoft"
   }
  ]
 }
