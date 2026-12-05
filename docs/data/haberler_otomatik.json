@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T11:52:48+00:00",
+ "guncelleme": "2026-12-05T17:55:16+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -126,6 +126,15 @@
    "grup": "Genel"
   },
   {
+   "id": "3a40f2d15c4d",
+   "tarih": "2026-12-05",
+   "kaynak": "BleepingComputer",
+   "baslik": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "ozet": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "grup": "Genel"
+  },
+  {
    "id": "2ce1bfce29ed",
    "tarih": "2026-12-05",
    "kaynak": "The Hacker News",
@@ -151,6 +160,15 @@
    "url": "https://gbhackers.com/exploit-geovision-camera-software/",
    "ozet": "Attackers abused internet-exposed GeoVision camera management software to execute commands on Windows hosts, tamper with Microsoft Defender, and deploy the XMRig cryptominer. Huntress reported malicious activity across 10 customer accounts covering 13 organizations in multiple industries, with most ",
    "grup": "Microsoft"
+  },
+  {
+   "id": "09ee05503634",
+   "tarih": "2026-12-05",
+   "kaynak": "BleepingComputer",
+   "baslik": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "ozet": "[...]",
+   "grup": "Genel"
   },
   {
    "id": "f9a9baf3ddfc",
@@ -282,7 +300,7 @@
    "id": "b74f09ff421f",
    "tarih": "2026-12-04",
    "kaynak": "Cybersecurity Dive",
-   "baslik": "DoorDash uncovered cyberattack that employed automated AI tools",
+   "baslik": "DoorDash uncovered cyberattack in November that employed automated AI tools",
    "url": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
    "ozet": "The food delivery platform said passwords and payment card data remains secure, but additional measures are being taken to harden company systems.",
    "grup": "Genel"
@@ -500,7 +518,7 @@
    "kaynak": "Cybersecurity Dive",
    "baslik": "Iran-linked hackers renew targeting of water, energy utilities",
    "url": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/",
-   "ozet": "A prolific threat actor has expanded its capabilities and now poses a larger concern, researchers said.",
+   "ozet": "A prolific threat actor has expanded its capabilities and now poses a larger threat, researchers said.",
    "grup": "Genel"
   },
   {
@@ -636,24 +654,6 @@
    "baslik": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
    "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
    "ozet": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The Patch Apocalypse is here Last month we saw 1,093 CVEs reported, b",
-   "grup": "Genel"
-  },
-  {
-   "id": "307f1a9df9aa",
-   "tarih": "2026-12-04",
-   "kaynak": "Hackread",
-   "baslik": "How to Deploy a Healthcare Fax API Without Exposing Legacy Lines",
-   "url": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/",
-   "ozet": "Learn how to deploy a healthcare fax API without exposing legacy fax lines, from securing EHR connections and callbacks to planning a gradual cutover.",
-   "grup": "Genel"
-  },
-  {
-   "id": "2e80ec5e5782",
-   "tarih": "2026-12-04",
-   "kaynak": "Help Net Security",
-   "baslik": "DoorDash breached by attackers using AI, user data accessed",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
-   "ozet": "Attackers using automated AI tools broke into DoorDash systems and accessed users&#8217; information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which ",
    "grup": "Genel"
   },
   {
