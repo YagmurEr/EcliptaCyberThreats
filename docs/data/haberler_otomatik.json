@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T02:53:18+00:00",
+ "guncelleme": "2026-12-05T11:52:48+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -54,6 +54,87 @@
  ],
  "haberler": [
   {
+   "id": "f723dfd3ac1f",
+   "tarih": "2026-12-05",
+   "kaynak": "GBHackers",
+   "baslik": "Hackers Use 1,075 YouTube Videos to Spread Malicious Chrome Extensions Targeting Roblox Players",
+   "url": "https://gbhackers.com/1075-youtube-videos-malicious-chrome-extensions/",
+   "ozet": "A newly identified 1,075 YouTube videos promoting malicious Chrome extensions disguised as Roblox utilities. Published across 334 channels, the videos amassed 3.57 million views by November 23, 2026, a measure of campaign reach rather than confirmed infections. In a December 4 report, researcher Ale",
+   "grup": "Genel"
+  },
+  {
+   "id": "e57e076a6aed",
+   "tarih": "2026-12-05",
+   "kaynak": "GBHackers",
+   "baslik": "AWS Launches Open-Source Credential Daemon to Protect Cloud Credentials From AI Agent Attacks",
+   "url": "https://gbhackers.com/aws-launches-open-source-credential-daemon/",
+   "ozet": "Amazon Web Services released AWS Credential Daemon (credsd) on December 4, 2026, to protect cloud credentials on developer workstations. Licensed under Apache 2.0, the daemon encrypts long-lived secrets at rest, refreshes sign-in sessions in the background, and issues short-lived AWS credentials on ",
+   "grup": "Genel"
+  },
+  {
+   "id": "d4d78b40951e",
+   "tarih": "2026-12-05",
+   "kaynak": "The Hacker News",
+   "baslik": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "ozet": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVS",
+   "grup": "Genel"
+  },
+  {
+   "id": "bf5b1116b5d1",
+   "tarih": "2026-12-05",
+   "kaynak": "The Hacker News",
+   "baslik": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "ozet": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on th",
+   "grup": "Genel"
+  },
+  {
+   "id": "a1ce6eda0fee",
+   "tarih": "2026-12-05",
+   "kaynak": "The Hacker News",
+   "baslik": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "ozet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,",
+   "grup": "Microsoft"
+  },
+  {
+   "id": "9141feccdbf6",
+   "tarih": "2026-12-05",
+   "kaynak": "GBHackers",
+   "baslik": "Microsoft Edge to Introduce Merkle Tree Certificates for Post-Quantum Authentication",
+   "url": "https://gbhackers.com/microsoft-edge-merkle-tree-certificates/",
+   "ozet": "Microsoft plans to introduce Merkle Tree Certificates (MTCs) in Edge in early 2027, bringing post-quantum server authentication to HTTPS. In its December 4 announcement, the Edge team also set a March 15, 2027 deadline to stop trusting certificate chains containing a certification authority (CA) cer",
+   "grup": "Microsoft"
+  },
+  {
+   "id": "7782c42c5311",
+   "tarih": "2026-12-05",
+   "kaynak": "GBHackers",
+   "baslik": "Hackers Deploy New PhantomNet Backdoor to Target Government and Enterprise Networks",
+   "url": "https://gbhackers.com/new-phantomnet-backdoor/",
+   "ozet": "Hackers deployed an updated PhantomNet backdoor in Russia’s HelloNet espionage campaign, using a WebAssembly loader to maintain access and modular plugins to execute commands and transfer files. Kaspersky researchers Anton Kargin and Konstantin Isakov identified the variant at fewer than ten Russian",
+   "grup": "Genel"
+  },
+  {
+   "id": "615036abdf2c",
+   "tarih": "2026-12-05",
+   "kaynak": "The Hacker News",
+   "baslik": "The State of Cybersecurity in the Age of AI",
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "ozet": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to",
+   "grup": "Genel"
+  },
+  {
+   "id": "2ce1bfce29ed",
+   "tarih": "2026-12-05",
+   "kaynak": "The Hacker News",
+   "baslik": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "ozet": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will se",
+   "grup": "Genel"
+  },
+  {
    "id": "1b612fe5f95c",
    "tarih": "2026-12-05",
    "kaynak": "Hackread",
@@ -61,6 +142,15 @@
    "url": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
    "ozet": "U.S. prosecutors charged a Bronx man in a fake Coinbase support scam that allegedly stole more than $6 million in crypto from over 50 Coinbase users.",
    "grup": "Genel"
+  },
+  {
+   "id": "0d234f3a9090",
+   "tarih": "2026-12-05",
+   "kaynak": "GBHackers",
+   "baslik": "Hackers Exploit GeoVision Camera Software to Deploy XMRig Cryptominer on Windows Systems",
+   "url": "https://gbhackers.com/exploit-geovision-camera-software/",
+   "ozet": "Attackers abused internet-exposed GeoVision camera management software to execute commands on Windows hosts, tamper with Microsoft Defender, and deploy the XMRig cryptominer. Huntress reported malicious activity across 10 customer accounts covering 13 organizations in multiple industries, with most ",
+   "grup": "Microsoft"
   },
   {
    "id": "f9a9baf3ddfc",
@@ -192,7 +282,7 @@
    "id": "b74f09ff421f",
    "tarih": "2026-12-04",
    "kaynak": "Cybersecurity Dive",
-   "baslik": "DoorDash uncovered cyberattack in November that employed automated AI tools",
+   "baslik": "DoorDash uncovered cyberattack that employed automated AI tools",
    "url": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
    "ozet": "The food delivery platform said passwords and payment card data remains secure, but additional measures are being taken to harden company systems.",
    "grup": "Genel"
@@ -410,7 +500,7 @@
    "kaynak": "Cybersecurity Dive",
    "baslik": "Iran-linked hackers renew targeting of water, energy utilities",
    "url": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/",
-   "ozet": "A prolific threat actor has expanded its capabilities and now poses a larger threat, researchers said.",
+   "ozet": "A prolific threat actor has expanded its capabilities and now poses a larger concern, researchers said.",
    "grup": "Genel"
   },
   {
@@ -567,24 +657,6 @@
    "grup": "Genel"
   },
   {
-   "id": "2ce1bfce29ed",
-   "tarih": "2026-12-04",
-   "kaynak": "The Hacker News",
-   "baslik": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "ozet": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will se",
-   "grup": "Genel"
-  },
-  {
-   "id": "2bfe74fb19d5",
-   "tarih": "2026-12-04",
-   "kaynak": "The Hacker News",
-   "baslik": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "ozet": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened.",
-   "grup": "Genel"
-  },
-  {
    "id": "254471629b87",
    "tarih": "2026-12-04",
    "kaynak": "Help Net Security",
@@ -592,51 +664,6 @@
    "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
    "ozet": "A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the &#8220;MH-&#8221; prefix follow",
    "grup": "Microsoft"
-  },
-  {
-   "id": "23bfdd1f01f9",
-   "tarih": "2026-12-04",
-   "kaynak": "BleepingComputer",
-   "baslik": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "ozet": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-   "grup": "Genel"
-  },
-  {
-   "id": "1e6bab83f990",
-   "tarih": "2026-12-04",
-   "kaynak": "SecurityWeek",
-   "baslik": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-   "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-   "ozet": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek.",
-   "grup": "Genel"
-  },
-  {
-   "id": "1dcccd803d21",
-   "tarih": "2026-12-04",
-   "kaynak": "GBHackers",
-   "baslik": "Google Chrome to Display Full-Page Security Warnings for Websites Using Older HTTPS Certificates",
-   "url": "https://gbhackers.com/google-chrome-to-display-warnings-older-https-certificates/",
-   "ozet": "Google Chrome intends to stop trusting website certificates that link to a certification authority using an ECDSA P-256 key on March 15, 2027. The Chrome Security Team announced this change on December 3 and reported that it had reached out to the authorities using the affected keys. Once this polic",
-   "grup": "Genel"
-  },
-  {
-   "id": "1d8e19e4666e",
-   "tarih": "2026-12-04",
-   "kaynak": "BleepingComputer",
-   "baslik": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "ozet": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-   "grup": "Genel"
-  },
-  {
-   "id": "12571e16d87e",
-   "tarih": "2026-12-04",
-   "kaynak": "Help Net Security",
-   "baslik": "Chrome’s March 2027 certificate change puts some website operators on a deadline",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
-   "ozet": "Google says Chrome intends to stop trusting certificate authority (CA) keys that use ECDSA P-256, also known as secp256r1, starting March 15, 2027. Under the plan, visitors to sites whose TLS certificates chain to an affected CA will see a full-page security warning. Website operators will need to i",
-   "grup": "Genel"
   },
   {
    "id": "0d4472641e74",
