@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T17:55:16+00:00",
+ "guncelleme": "2026-12-06T02:17:45+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -90,6 +90,15 @@
    "grup": "Genel"
   },
   {
+   "id": "adfec11ac3ac",
+   "tarih": "2026-12-05",
+   "kaynak": "The Hacker News",
+   "baslik": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "ozet": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools autom",
+   "grup": "Genel"
+  },
+  {
    "id": "a1ce6eda0fee",
    "tarih": "2026-12-05",
    "kaynak": "The Hacker News",
@@ -99,6 +108,24 @@
    "grup": "Microsoft"
   },
   {
+   "id": "9b8de0da4a23",
+   "tarih": "2026-12-05",
+   "kaynak": "BleepingComputer",
+   "baslik": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "ozet": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "grup": "Genel"
+  },
+  {
+   "id": "9926459b9adc",
+   "tarih": "2026-12-05",
+   "kaynak": "SecurityWeek",
+   "baslik": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "ozet": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
+  {
    "id": "9141feccdbf6",
    "tarih": "2026-12-05",
    "kaynak": "GBHackers",
@@ -106,6 +133,15 @@
    "url": "https://gbhackers.com/microsoft-edge-merkle-tree-certificates/",
    "ozet": "Microsoft plans to introduce Merkle Tree Certificates (MTCs) in Edge in early 2027, bringing post-quantum server authentication to HTTPS. In its December 4 announcement, the Edge team also set a March 15, 2027 deadline to stop trusting certificate chains containing a certification authority (CA) cer",
    "grup": "Microsoft"
+  },
+  {
+   "id": "8483b137831a",
+   "tarih": "2026-12-05",
+   "kaynak": "BleepingComputer",
+   "baslik": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "ozet": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "grup": "Genel"
   },
   {
    "id": "7782c42c5311",
@@ -123,6 +159,15 @@
    "baslik": "The State of Cybersecurity in the Age of AI",
    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
    "ozet": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to",
+   "grup": "Genel"
+  },
+  {
+   "id": "50afcaf81d82",
+   "tarih": "2026-12-05",
+   "kaynak": "The Hacker News",
+   "baslik": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "ozet": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weakness",
    "grup": "Genel"
   },
   {
@@ -360,6 +405,15 @@
    "grup": "Genel"
   },
   {
+   "id": "a6a8896269f9",
+   "tarih": "2026-12-04",
+   "kaynak": "Dark Reading",
+   "baslik": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+   "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "ozet": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+   "grup": "Genel"
+  },
+  {
    "id": "a2bf04cb1348",
    "tarih": "2026-12-04",
    "kaynak": "BleepingComputer",
@@ -594,51 +648,6 @@
    "grup": "Genel"
   },
   {
-   "id": "524e2ebfc037",
-   "tarih": "2026-12-04",
-   "kaynak": "BleepingComputer",
-   "baslik": "G.SKILL website hacked to distribute malware in software downloads",
-   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "ozet": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-   "grup": "Genel"
-  },
-  {
-   "id": "4edf83fff5e5",
-   "tarih": "2026-12-04",
-   "kaynak": "SecurityWeek",
-   "baslik": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-   "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-   "ozet": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWe",
-   "grup": "Genel"
-  },
-  {
-   "id": "4e086d369e40",
-   "tarih": "2026-12-04",
-   "kaynak": "Help Net Security",
-   "baslik": "Method Security raises $140 million to deploy AI cyber defense in restricted environments",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/",
-   "ozet": "Method has announced a $140 million Series B financing led by Thrive Capital and Elad Gil, with participation from existing investors Andreessen Horowitz and General Catalyst, and Pax Ventures, as well as new investors 137 Ventures, Glynn Capital, Positive Sum, and Cognition Ventures. The funding wi",
-   "grup": "Genel"
-  },
-  {
-   "id": "4b3aec135898",
-   "tarih": "2026-12-04",
-   "kaynak": "Dark Reading",
-   "baslik": "November's Outages Are a Resilience Wake-up Call",
-   "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-   "ozet": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
-   "grup": "Genel"
-  },
-  {
-   "id": "3d04164c61d0",
-   "tarih": "2026-12-04",
-   "kaynak": "SecurityWeek",
-   "baslik": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-   "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-   "ozet": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek.",
-   "grup": "Genel"
-  },
-  {
    "id": "3aae7f73c268",
    "tarih": "2026-12-04",
    "kaynak": "SecurityWeek",
@@ -646,15 +655,6 @@
    "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
    "ozet": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek.",
    "grup": "F5"
-  },
-  {
-   "id": "364b978cc5a3",
-   "tarih": "2026-12-04",
-   "kaynak": "Help Net Security",
-   "baslik": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
-   "ozet": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The Patch Apocalypse is here Last month we saw 1,093 CVEs reported, b",
-   "grup": "Genel"
   },
   {
    "id": "254471629b87",
@@ -3436,69 +3436,6 @@
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-shares-how-to-fix-broken-exchange-online-ews-apps/",
    "ozet": "Microsoft says IT admins can re-enable the retired Exchange Web Services (EWS) API in Exchange Online to fix EWS apps that have stopped working. [...]",
    "grup": "Microsoft"
-  },
-  {
-   "id": "f6f763b9dab2",
-   "tarih": "2026-10-21",
-   "kaynak": "Dark Reading",
-   "baslik": "Marvell, Microsoft &amp; Oracle Work to Standardize Data Center Hardware Security",
-   "url": "https://www.darkreading.com/cloud-security/marvell-microsoft-oracle-standardize-data-center-hardware-security",
-   "ozet": "The effort is aimed at standardizing a NIST FIPS 140-3 Level 3 integrated HSM for cloud and hyperscale data center infrastructure.",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "ba8deb36fe9d",
-   "tarih": "2026-10-21",
-   "kaynak": "BleepingComputer",
-   "baslik": "Microsoft PowerToys adds CursorHide, Button Lock mouse tools",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-powertoys-adds-cursorhide-button-lock-mouse-tools/",
-   "ozet": "Microsoft has released PowerToys 0.102, with two new mouse utilities, new command-line tools, and Command Palette improvements. [...]",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "7f88afbf76a3",
-   "tarih": "2026-10-21",
-   "kaynak": "The Hacker News",
-   "baslik": "Attackers Abuse UpdraftCentral Keys to Plant Backdoors on WordPress Sites",
-   "url": "https://thehackernews.com/2026/10/attackers-abuse-updraftcentral-keys-to.html",
-   "ozet": "Unknown threat actors breached TeamUpdraft's website and potentially gained unauthorized access to customers' connection keys for UpdraftCentral, UpdraftVault, and UpdraftClone, using them to backdoor WordPress sites. TeamUpdraft is the developer behind UpdraftPlus, a popular WordPress backup plugin",
-   "grup": "WordPress"
-  },
-  {
-   "id": "73d154fe3b9b",
-   "tarih": "2026-10-21",
-   "kaynak": "BleepingComputer",
-   "baslik": "Microsoft says October updates didn’t actually fix VPN issues",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-didnt-actually-fix-vpn-issues-caused-by-windows-updates/",
-   "ozet": "Microsoft says it mistakenly flagged a bug causing Always On VPN connection issues as fixed in the October 2026 Windows 11 cumulative updates. [...]",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "5f2ddb413304",
-   "tarih": "2026-10-21",
-   "kaynak": "Dark Reading",
-   "baslik": "'PHP2Shell' Bugs Signal Red Alert for Security Industry",
-   "url": "https://www.darkreading.com/application-security/php2shell-bugs-red-alert-security-industry",
-   "ozet": "Security teams are scrambling to remediate two critical PHP vulnerabilities following leaked details and reports of exploitation attempts.",
-   "grup": "PHP"
-  },
-  {
-   "id": "13820dacd5f3",
-   "tarih": "2026-10-21",
-   "kaynak": "Dark Reading",
-   "baslik": "Decades-Old Windows Utility Powers Modern ClickFix Attack",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/decades-old-windows-utility-modern-clickfix-attack",
-   "ozet": "The attack uses malicious Google search results related to Amazon and leverages the &quot;finger&quot; utility to launch a CAPTCHA that installs malware, including the Lumma stealer.",
-   "grup": "Microsoft"
-  },
-  {
-   "id": "0f04a6f0fbac",
-   "tarih": "2026-10-21",
-   "kaynak": "BleepingComputer",
-   "baslik": "Stolen UpdraftCentral keys used to backdoor WordPress sites",
-   "url": "https://www.bleepingcomputer.com/news/security/stolen-updraftcentral-keys-used-to-backdoor-wordpress-sites/",
-   "ozet": "A threat actor breached TeamUpdraft's website, a developer of popular WordPress backup and security plugins, potentially compromising UpdraftCentral connection keys that can send commands to connected websites. [...]",
-   "grup": "WordPress"
   }
  ]
 }
