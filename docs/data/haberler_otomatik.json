@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T02:17:45+00:00",
+ "guncelleme": "2026-12-06T11:49:39+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -53,6 +53,15 @@
   }
  ],
  "haberler": [
+  {
+   "id": "f25aec09c883",
+   "tarih": "2026-12-06",
+   "kaynak": "Help Net Security",
+   "baslik": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
+   "url": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
+   "ozet": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team wo",
+   "grup": "Genel"
+  },
   {
    "id": "f723dfd3ac1f",
    "tarih": "2026-12-05",
@@ -636,15 +645,6 @@
    "baslik": "AI has ended the assumption that an obscure OT device is a safe one",
    "url": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
    "ozet": "Devices reachable from the internet became the fastest-growing way into industrial networks this year, named as an initial attack vector by 44% compared with 33% in 2025, according to the SANS Institute&#8217;s 2026 survey on AI threats to OT and IC security. The survey also found that 39% had seen ",
-   "grup": "Genel"
-  },
-  {
-   "id": "53cd409a3d55",
-   "tarih": "2026-12-04",
-   "kaynak": "BleepingComputer",
-   "baslik": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "ozet": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
    "grup": "Genel"
   },
   {
